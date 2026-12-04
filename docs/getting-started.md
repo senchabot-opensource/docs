@@ -1,6 +1,6 @@
 ---
 title: Getting Started
-description: Get started with Senchabot — a multi-purpose Discord, Twitch, and Kick bot bot for content creators to unify commands and announcements under a single dashboard.
+description: Get started with Senchabot — a multi-purpose bot for Discord, Twitch, Kick, YouTube, TikTok and Telegram that brings commands and announcements under a single dashboard.
 ---
 
 # Getting Started

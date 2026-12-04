@@ -73,3 +73,14 @@ These variables are used in Twitch livestream announcement messages.
 | `{twitch.url}` | The Twitch stream URL. |
 | `{stream.title}` | The current stream title. |
 | `{stream.category}` | The current stream category/game. |
+
+## TikTok Stream Variables
+
+These variables are used in TikTok livestream announcement messages, which are set in the Senchabot Dashboard. See [TikTok Live Stream Announcements](/discord-bot/live-stream-announcements#tiktok-announcement-message).
+
+| Variable | Description |
+| :-- | :-- |
+| `{username}` | The name the streamer shows on TikTok. |
+| `{url}` | The link to the streamer's TikTok LIVE. |
+| `{title}` | The stream's title. |
+| `{viewers}` | The number of viewers when the announcement is posted. |

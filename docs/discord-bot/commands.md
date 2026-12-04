@@ -1,6 +1,6 @@
 ---
 title: Discord Bot — Commands
-description: Complete reference for Senchabot Discord slash commands including Twitch and Kick live stream announcements, YouTube video announcements, purge, and server settings.
+description: Complete reference for Senchabot Discord slash commands including Twitch, Kick and TikTok live stream announcements, YouTube video announcements, purge, and server settings.
 ---
 
 <script setup>
@@ -15,8 +15,10 @@ import { DISCORD_TRIGGERS_ENABLED } from '../.vitepress/theme/flags'
 | :-- | :-- |
 | /set-twitch | Add Twitch livestream announcement for a channel. |
 | /set-kick | Add Kick livestream announcement for a channel. |
+| /set-tiktok | Add TikTok livestream announcement for a TikTok channel linked to Senchabot. |
 | /del-twitch | Remove Twitch livestream announcement. |
 | /del-kick | Remove Kick livestream announcement. |
+| /del-tiktok | Remove TikTok livestream announcement. |
 | /streamer-list | List tracked Twitch and Kick streamers. |
 | /set-youtube | Announce a YouTube channel's new videos in a channel. |
 | /del-youtube | Stop announcing a YouTube channel's videos. |
@@ -35,6 +37,10 @@ import { DISCORD_TRIGGERS_ENABLED } from '../.vitepress/theme/flags'
 ::: info Information
 
 Custom slash command management commands are documented in [`Custom Commands`](/discord-bot/custom-commands).
+:::
+
+::: tip TikTok
+`/set-tiktok` only takes TikTok channels that are linked to Senchabot. See [TikTok Live Stream Announcements](/discord-bot/live-stream-announcements#tiktok-live-stream-announcements) for linking a channel and the command options.
 :::
 
 <!-- Custom Commands Button -->

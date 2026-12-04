@@ -1,6 +1,6 @@
 ---
 title: Başlamadan Önce
-description: Senchabot'u kullanmaya başlayın — Twitch, Kick ve Discord için çok platformlu bir bot.
+description: Senchabot'u kullanmaya başlayın — Discord, Twitch, Kick, YouTube, TikTok ve Telegram için çok platformlu bir bot.
 ---
 
 # Başlamadan Önce

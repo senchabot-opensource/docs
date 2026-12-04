@@ -1,6 +1,6 @@
 ---
 title: Discord Botu — Komutlar
-description: Senchabot Discord slash komutlarının tam referansı; Twitch ve Kick yayın duyuruları, YouTube video duyuruları, purge ve sunucu ayarları dahil.
+description: Senchabot Discord slash komutlarının tam referansı; Twitch, Kick ve TikTok yayın duyuruları, YouTube video duyuruları, purge ve sunucu ayarları dahil.
 ---
 
 <script setup>
@@ -15,8 +15,10 @@ import { DISCORD_TRIGGERS_ENABLED } from '../../.vitepress/theme/flags'
 | :-- | :-- |
 | /set-twitch | Kanal için Twitch canlı yayın duyurusu ekler. |
 | /set-kick | Kanal için Kick canlı yayın duyurusu ekler. |
+| /set-tiktok | Senchabot'a bağlı bir TikTok kanalı için canlı yayın duyurusu ekler. |
 | /del-twitch | Twitch canlı yayın duyurusunu kaldırır. |
 | /del-kick | Kick canlı yayın duyurusunu kaldırır. |
+| /del-tiktok | TikTok canlı yayın duyurusunu kaldırır. |
 | /streamer-list | Canlı yayın duyuruları için eklenmiş Twitch ve Kick yayıncılarını listeler. |
 | /set-youtube | Bir YouTube kanalının yeni videolarını bir kanalda duyurur. |
 | /del-youtube | Bir YouTube kanalının video duyurularını durdurur. |
@@ -35,6 +37,10 @@ import { DISCORD_TRIGGERS_ENABLED } from '../../.vitepress/theme/flags'
 ::: info Bilgilendirme
 
 Özel slash komut yönetimi komutları [`Özel Komutlar`](/tr/discord-bot/custom-commands) sayfasında belgelenmiştir.
+:::
+
+::: tip TikTok
+`/set-tiktok` yalnızca Senchabot'a bağlı TikTok kanallarını kabul eder. Kanalı bağlamak ve komut seçenekleri için [TikTok Canlı Yayın Duyuruları](/tr/discord-bot/live-stream-announcements#tiktok-live-stream-announcements) bölümüne bakın.
 :::
 
 <!-- Custom Commands Button -->

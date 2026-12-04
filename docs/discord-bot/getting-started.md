@@ -1,6 +1,6 @@
 ---
 title: Discord Bot — Getting Started
-description: Invite Senchabot to your Discord server and start managing your community with slash commands, Twitch and Kick live stream announcements, and moderation tools.
+description: Invite Senchabot to your Discord server and start managing your community with slash commands, Twitch, Kick and TikTok live stream announcements, and moderation tools.
 ---
 
 # Discord Bot — Getting Started
