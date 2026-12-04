@@ -1,4 +1,4 @@
-import { writeFileSync, mkdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { defineConfig } from 'vitepress'
 
@@ -98,6 +98,76 @@ const structuredData = {
   ],
 }
 
+const SITE_DESCRIPTION =
+  'A multi-purpose bot for Discord, Twitch, Kick, YouTube, TikTok and Telegram: commands, moderation, live announcements and stream overlays in one dashboard.'
+
+/** A page's public URL from its source path: `tr/extensions.md` -> `${SITE_URL}/tr/extensions`. */
+function pageUrl(relativePath: string) {
+  const path = relativePath.replace(/\.md$/, '').replace(/(^|\/)index$/, '')
+  return path === '' ? SITE_URL : `${SITE_URL}/${path}`
+}
+
+/** The same page in the other language, when both exist: `extensions.md` <-> `tr/extensions.md`. */
+function languageAlternates(relativePath: string, pages: string[]) {
+  const en = relativePath.startsWith('tr/') ? relativePath.slice(3) : relativePath
+  const tr = `tr/${en}`
+  if (!pages.includes(en) || !pages.includes(tr)) return []
+  return [
+    ['link', { rel: 'alternate', hreflang: 'en', href: pageUrl(en) }],
+    ['link', { rel: 'alternate', hreflang: 'tr', href: pageUrl(tr) }],
+    ['link', { rel: 'alternate', hreflang: 'x-default', href: pageUrl(en) }],
+  ]
+}
+
+function plainText(markdown: string) {
+  return markdown
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/\*\*|`/g, '')
+    .trim()
+}
+
+/**
+ * FAQPage data from the page itself, so it can't drift from what readers see: every `### question`
+ * under the `## <faqSection>` heading, with the paragraphs below it as the answer.
+ */
+function faqStructuredData(filePath: string, section: string) {
+  const lines = readFileSync(filePath, 'utf8').split('\n')
+  const start = lines.findIndex((line) => line.trim() === `## ${section}`)
+  if (start === -1) return null
+  const items: { question: string; answer: string[] }[] = []
+  for (const line of lines.slice(start + 1)) {
+    if (line.startsWith('## ')) break
+    if (line.startsWith('### ')) items.push({ question: line.slice(4).trim(), answer: [] })
+    else if (line.trim() && items.length) items[items.length - 1].answer.push(line.trim())
+  }
+  if (!items.length) return null
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map(({ question, answer }) => ({
+      '@type': 'Question',
+      name: plainText(question),
+      acceptedAnswer: { '@type': 'Answer', text: plainText(answer.join(' ')) },
+    })),
+  }
+}
+
+function extensionsStructuredData(lang: string, description: string) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Senchabot Extensions',
+    url: lang === 'tr' ? 'https://extensions.senchabot.com/tr' : 'https://extensions.senchabot.com',
+    applicationCategory: 'MultimediaApplication',
+    operatingSystem: 'Windows, macOS, Linux',
+    description,
+    inLanguage: lang,
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    publisher: { '@type': 'Organization', name: 'Senchabot', url: 'https://senchabot.com' },
+  }
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   vite: {
@@ -106,7 +176,8 @@ export default defineConfig({
     }
   },
   title: 'Senchabot',
-  description: 'Documentation',
+  // Pages without their own frontmatter description fall back to this one.
+  description: SITE_DESCRIPTION,
 
   lastUpdated: true,
   cleanUrls: true,
@@ -128,13 +199,16 @@ export default defineConfig({
   },
 
   transformHead({ pageData, siteConfig }) {
-    const pagePath = pageData.relativePath.replace(/\.md$/, '').replace(/\/index$/, '')
-    const canonicalUrl = pagePath === '' ? SITE_URL : `${SITE_URL}/${pagePath}`
+    const canonicalUrl = pageUrl(pageData.relativePath)
     const pageTitle = pageData.frontmatter.title || siteConfig.site.title
     const pageDescription = pageData.frontmatter.description || siteConfig.site.description
+    const lang = pageData.relativePath.startsWith('tr/') ? 'tr' : 'en'
 
     const head: any[] = [
       ['link', { rel: 'canonical', href: canonicalUrl }],
+      ...languageAlternates(pageData.relativePath, siteConfig.pages),
+      ['meta', { property: 'og:url', content: canonicalUrl }],
+      ['meta', { property: 'og:locale', content: lang === 'tr' ? 'tr_TR' : 'en_US' }],
       ['meta', { property: 'og:title', content: `${pageTitle} | Senchabot Docs` }],
       ['meta', { property: 'og:description', content: pageDescription }],
       ['meta', { property: 'twitter:title', content: `${pageTitle} | Senchabot Docs` }],
@@ -150,36 +224,36 @@ export default defineConfig({
       ])
     }
 
+    // Opt-in per page in its frontmatter: `faqSection: <the FAQ's H2 heading>`, `extensionsSchema: true`.
+    const { faqSection, extensionsSchema } = pageData.frontmatter
+    if (faqSection) {
+      const faq = faqStructuredData(resolve(siteConfig.srcDir, pageData.relativePath), faqSection)
+      if (faq) head.push(['script', { type: 'application/ld+json' }, JSON.stringify(faq)])
+    }
+    if (extensionsSchema) {
+      head.push([
+        'script',
+        { type: 'application/ld+json' },
+        JSON.stringify(extensionsStructuredData(lang, pageDescription)),
+      ])
+    }
+
     return head
   },
 
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }],
-    [
-      'meta',
-      {
-        name: 'description',
-        content:
-          'A multi-purpose Discord, Twitch, and Kick bot for content creators to manage their communities.'
-      }
-    ],
+    // No site-wide `description`, `og:description` or `og:url` here: a description in this list
+    // stops VitePress from writing each page's own, so every page would show the same snippet in
+    // search. transformHead writes them per page.
     ['meta', { name: 'theme-color', content: '#20AB8C' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Senchabot' }],
-    ['meta', { property: 'og:url', content: SITE_URL }],
     [
       'meta',
       {
         property: 'og:image',
         content: `${SITE_URL}/og-image.svg`
-      }
-    ],
-    [
-      'meta',
-      {
-        property: 'og:description',
-        content:
-          'A multi-purpose Discord, Twitch, and Kick bot for content creators to manage their communities.'
       }
     ],
     ['meta', { name: 'twitter:site', content: '@senchabot' }],
@@ -463,6 +537,10 @@ export default defineConfig({
             text: 'Extensions',
             link: '/extensions'
           },
+          {
+            text: 'Multistream Tools',
+            link: '/multistream-tools'
+          },
         ]
       }
     },
@@ -668,6 +746,10 @@ export default defineConfig({
           {
             text: 'Extensions',
             link: '/tr/extensions'
+          },
+          {
+            text: 'Multistream Araçları',
+            link: '/tr/multistream-tools'
           }
           // Variables - Twitch & Discord - TR
           // { text: "Değişkenler", link: "/variables" },

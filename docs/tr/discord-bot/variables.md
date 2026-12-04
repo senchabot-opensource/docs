@@ -73,3 +73,14 @@ Bu değişkenler Twitch canlı yayın duyuru mesajlarında kullanılır.
 | `{twitch.url}` | Twitch yayın URL'si. |
 | `{stream.title}` | Mevcut yayın başlığı. |
 | `{stream.category}` | Mevcut yayın kategorisi/oyunu. |
+
+## TikTok Stream Değişkenleri
+
+Bu değişkenler TikTok canlı yayın duyuru mesajlarında kullanılır. Bu mesajlar Senchabot Dashboard üzerinden ayarlanır: [TikTok Canlı Yayın Duyuruları](/tr/discord-bot/live-stream-announcements#tiktok-announcement-message).
+
+| Değişken | Açıklama |
+| :-- | :-- |
+| `{username}` | Yayıncının TikTok'ta görünen adı. |
+| `{url}` | Yayıncının TikTok LIVE linki. |
+| `{title}` | Yayının başlığı. |
+| `{viewers}` | Duyuru gönderildiği andaki izleyici sayısı. |

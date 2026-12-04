@@ -1,7 +1,7 @@
 ---
 outline: [2, 4]
 title: Discord Bot — Live Stream Announcements
-description: Configure Twitch and Kick livestream announcements in your Discord server with Senchabot.
+description: Configure Twitch, Kick and TikTok livestream announcements in your Discord server with Senchabot.
 ---
 
 # Discord Bot — Live Stream Announcements <Badge type="warning" text="NEW"/>
@@ -865,3 +865,160 @@ Use the `|` (pipe) character to match multiple categories in a single filter, e.
     </DiscordMessage>
 </DiscordMessages>
 :::
+
+## TikTok Live Stream Announcements <Badge type="warning" text="NEW"/> {#tiktok-live-stream-announcements}
+
+Senchabot posts in your Discord channel when a TikTok channel goes live. Only TikTok channels **linked to Senchabot** can be announced, so the channel's owner links it once before you add it.
+
+### Linking the TikTok Channel {#tiktok-linking}
+
+The owner of the TikTok channel does this once, from their own Senchabot account. No TikTok login is needed.
+
+1. Sign in to Senchabot and open [Link your TikTok channel](https://senchabot.com/dashboard/link-tiktok).
+2. Enter the TikTok username and select **Get code**.
+3. Paste the code anywhere in the TikTok bio and save. A code works for 30 minutes.
+4. Keep the page open until it shows the channel as linked. The code can then be removed from the bio.
+
+### Adding a Streamer
+<br>
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="set-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="                 "
+    optionPillKey2="channel"
+    optionPillValue2="                 "
+    >
+</ApplicationCommands>
+
+**Parameters:**
+- `tiktok-username` — **(Required)** The TikTok channel: `@username`, `username` or a link to its TikTok profile.
+- `channel` — **(Required)** The Discord text or announcement channel where the streams are announced.
+
+::: details Example Usage
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="set-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="@senchabot"
+    optionPillKey2="channel"
+    optionPillValue2="tiktok-streams"
+    >
+</ApplicationCommands>
+<br>
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        <template #interactions>
+            <DiscordInteraction :ephemeral="true" profile="user" :command="true">set-tiktok live</DiscordInteraction>
+        </template>
+        <DiscordMarkdown>
+            TikTok creator `@senchabot` will be announced in `tiktok-streams`.
+        </DiscordMarkdown>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+::: details Example Usage (Channel Not Linked)
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="set-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="@senchabot"
+    optionPillKey2="channel"
+    optionPillValue2="tiktok-streams"
+    >
+</ApplicationCommands>
+<br>
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        <template #interactions>
+            <DiscordInteraction :ephemeral="true" profile="user" :command="true">set-tiktok live</DiscordInteraction>
+        </template>
+        <DiscordMarkdown>
+            TikTok account `@senchabot` isn't linked to Senchabot yet. Its owner can link it at https://senchabot.com/dashboard/link-tiktok, then try again.
+        </DiscordMarkdown>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+::: info Information
+
+- Senchabot needs the **Send Messages** and **Embed Links** permissions in the announcement channel.
+- To move a streamer to another channel, run the command again with the new channel.
+- You can also add TikTok streamers from your server's **Announcements** page in the [Senchabot Dashboard](https://senchabot.com/dashboard).
+:::
+
+### Deleting a Streamer
+
+<br>
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="del-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="                 "
+    >
+</ApplicationCommands>
+
+::: details Example Usage
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="del-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="@senchabot"
+    >
+</ApplicationCommands>
+<br>
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        <template #interactions>
+            <DiscordInteraction :ephemeral="true" profile="user" :command="true">del-tiktok live</DiscordInteraction>
+        </template>
+        <DiscordMarkdown>
+            TikTok creator `@senchabot` has been removed from announcements.
+        </DiscordMarkdown>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+### Announcement Message {#tiktok-announcement-message}
+
+Without a message of your own, Senchabot announces a TikTok stream with `{username} is now live on TikTok! {url}`, in the language set with `/set-lang`.
+
+::: details Example Announcement
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        Senchabot is now live on TikTok! https://www.tiktok.com/@senchabot/live
+        <template #embeds>
+            <DiscordEmbed
+                embed-title="Senchabot - TikTok Live"
+                url="https://www.tiktok.com/@senchabot/live"
+                border-color="#010101"
+            >
+                Building overlays live
+                <template #footer>tiktok</template>
+            </DiscordEmbed>
+        </template>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+TikTok announcement messages are changed in the [Senchabot Dashboard](https://senchabot.com/dashboard), not with a Discord command:
+
+- **For one streamer:** open your server's **Announcements** page and fill in **Custom Message** for the TikTok streamer.
+- **For the whole server:** open your server's **Settings**, go to the **Live Stream Announcements** tab and fill in **Default TikTok Announcement Message**.
+
+A streamer's own message comes first, then the server's default, then the built-in message. These variables work in both:
+
+| Variable | Description |
+| :-- | :-- |
+| `{username}` | The name the streamer shows on TikTok. |
+| `{url}` | The link to the streamer's TikTok LIVE. |
+| `{title}` | The stream's title. |
+| `{viewers}` | The number of viewers when the announcement is posted. |
+
+### Differences from Twitch and Kick
+
+- There is no default announcement channel for TikTok: `channel` is always required.
+- There are no category filters, because TikTok LIVE has no categories.
+- `/streamer-list` doesn't show TikTok streamers. You can see them on your server's **Announcements** page in the Dashboard.
+- Each stream is announced once. The **Stream Announcement Cooldown** setting, 5 minutes unless you change it, applies to TikTok too.

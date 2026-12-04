@@ -1,7 +1,7 @@
 ---
 outline: [2, 4]
 title: Discord Botu — Canlı Yayın Duyuruları
-description: Discord sunucunuzda Senchabot ile Twitch ve Kick canlı yayın duyurularını yapılandırın.
+description: Discord sunucunuzda Senchabot ile Twitch, Kick ve TikTok canlı yayın duyurularını yapılandırın.
 ---
 
 # Discord Botu — Canlı Yayın Duyuruları <Badge type="warning" text="NEW"/>
@@ -860,3 +860,160 @@ Tek bir filtrede birden fazla kategori eşleştirmek için `|` (pipe) karakterin
     </DiscordMessage>
 </DiscordMessages>
 :::
+
+## TikTok Canlı Yayın Duyuruları <Badge type="warning" text="NEW"/> {#tiktok-live-stream-announcements}
+
+Bir TikTok kanalı canlı yayına başladığında Senchabot bunu Discord kanalınızda duyurur. Yalnızca **Senchabot'a bağlı** TikTok kanalları duyurulabilir. Bu yüzden kanalı eklemeden önce kanal sahibinin onu bir kez bağlaması gerekir.
+
+### TikTok Kanalını Bağlama {#tiktok-linking}
+
+Bu adımı TikTok kanalının sahibi kendi Senchabot hesabından bir kez yapar. TikTok ile giriş gerekmez.
+
+1. Senchabot'a giriş yapın ve [TikTok kanalınızı bağlayın](https://senchabot.com/dashboard/link-tiktok) sayfasını açın.
+2. TikTok kullanıcı adını yazın ve **Kodu Al** düğmesine basın.
+3. Kodu TikTok biyografisinin herhangi bir yerine yapıştırıp kaydedin. Kodlar 30 dakika geçerlidir.
+4. Sayfa kanalın bağlandığını gösterene kadar açık kalsın. Sonrasında kodu biyografiden silebilirsiniz.
+
+### Yayıncı Ekleme
+<br>
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="set-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="                 "
+    optionPillKey2="channel"
+    optionPillValue2="                 "
+    >
+</ApplicationCommands>
+
+**Parametreler:**
+- `tiktok-username` — **(Zorunlu)** TikTok kanalı: `@kullaniciadi`, `kullaniciadi` ya da TikTok profil linki.
+- `channel` — **(Zorunlu)** Yayınların duyurulacağı Discord yazı kanalı ya da duyuru kanalı.
+
+::: details Örnek Kullanım
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="set-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="@senchabot"
+    optionPillKey2="channel"
+    optionPillValue2="tiktok-yayınları"
+    >
+</ApplicationCommands>
+<br>
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        <template #interactions>
+            <DiscordInteraction :ephemeral="true" profile="user" :command="true">set-tiktok live</DiscordInteraction>
+        </template>
+        <DiscordMarkdown>
+            TikTok yayıncısı `@senchabot` artık `tiktok-yayınları` kanalında duyurulacak.
+        </DiscordMarkdown>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+::: details Örnek Kullanım (Kanal Bağlı Değilse)
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="set-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="@senchabot"
+    optionPillKey2="channel"
+    optionPillValue2="tiktok-yayınları"
+    >
+</ApplicationCommands>
+<br>
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        <template #interactions>
+            <DiscordInteraction :ephemeral="true" profile="user" :command="true">set-tiktok live</DiscordInteraction>
+        </template>
+        <DiscordMarkdown>
+            `@senchabot` TikTok hesabı henüz Senchabot'a bağlı değil. Hesap sahibi https://senchabot.com/dashboard/link-tiktok adresinden bağladıktan sonra tekrar deneyin.
+        </DiscordMarkdown>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+::: info Bilgilendirme
+
+- Senchabot'un duyuru kanalında **Mesaj Gönder** ve **Bağlantı Yerleştir** yetkileri olmalıdır.
+- Yayıncıyı başka bir kanala taşımak için komutu yeni kanalla tekrar çalıştırın.
+- TikTok yayıncılarını [Senchabot Dashboard](https://senchabot.com/dashboard) üzerinden, sunucunuzun **Duyurular** sayfasından da ekleyebilirsiniz.
+:::
+
+### Yayıncı Silme
+
+<br>
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="del-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="                 "
+    >
+</ApplicationCommands>
+
+::: details Örnek Kullanım
+<ApplicationCommands
+    appCmd-icon="https://cdn.discordapp.com/avatars/1039550209274945587/026fae6fce576363a3ea9c6ebba467bb.webp"
+    appCmd-name="del-tiktok live"
+    optionPillKey="tiktok-username"
+    optionPillValue="@senchabot"
+    >
+</ApplicationCommands>
+<br>
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        <template #interactions>
+            <DiscordInteraction :ephemeral="true" profile="user" :command="true">del-tiktok live</DiscordInteraction>
+        </template>
+        <DiscordMarkdown>
+            TikTok yayıncısı `@senchabot` duyurulardan kaldırıldı.
+        </DiscordMarkdown>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+### Duyuru Mesajı {#tiktok-announcement-message}
+
+Kendi mesajınızı yazmadıysanız Senchabot TikTok yayınlarını `{username} TikTok'ta canlı yayına başladı! {url}` mesajıyla duyurur. Mesajın dili `/set-lang` ile seçtiğiniz dildir.
+
+::: details Örnek Duyuru
+<DiscordMessages>
+    <DiscordMessage profile="bot" role-color="#1fab89">
+        Senchabot TikTok'ta canlı yayına başladı! https://www.tiktok.com/@senchabot/live
+        <template #embeds>
+            <DiscordEmbed
+                embed-title="Senchabot - TikTok Live"
+                url="https://www.tiktok.com/@senchabot/live"
+                border-color="#010101"
+            >
+                Canlı yayında overlay yapıyoruz
+                <template #footer>tiktok</template>
+            </DiscordEmbed>
+        </template>
+    </DiscordMessage>
+</DiscordMessages>
+:::
+
+TikTok duyuru mesajları Discord komutuyla değil, [Senchabot Dashboard](https://senchabot.com/dashboard) üzerinden değiştirilir:
+
+- **Tek bir yayıncı için:** sunucunuzun **Duyurular** sayfasını açın ve TikTok yayıncısının **Özel Mesaj** alanını doldurun.
+- **Tüm sunucu için:** sunucunuzun **Ayarlar** sayfasında **Canlı Yayın Duyuruları** sekmesini açın ve **Varsayılan TikTok Duyuru Mesajı** alanını doldurun.
+
+Önce yayıncının kendi mesajı, yoksa sunucunun varsayılan mesajı, o da yoksa hazır mesaj kullanılır. İki alanda da şu değişkenleri kullanabilirsiniz:
+
+| Değişken | Açıklama |
+| :-- | :-- |
+| `{username}` | Yayıncının TikTok'ta görünen adı. |
+| `{url}` | Yayıncının TikTok LIVE linki. |
+| `{title}` | Yayının başlığı. |
+| `{viewers}` | Duyuru gönderildiği andaki izleyici sayısı. |
+
+### Twitch ve Kick'ten Farkları
+
+- TikTok için varsayılan duyuru kanalı yoktur: `channel` her zaman zorunludur.
+- Kategori filtresi yoktur, çünkü TikTok LIVE'da kategori bulunmaz.
+- `/streamer-list` TikTok yayıncılarını göstermez. Onları Dashboard'da sunucunuzun **Duyurular** sayfasında görebilirsiniz.
+- Her yayın bir kez duyurulur. **Yayın Duyurusu Bekleme Süresi** ayarı TikTok için de geçerlidir; siz değiştirmediyseniz 5 dakikadır.
