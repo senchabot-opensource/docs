@@ -11,7 +11,7 @@ Aynı anda birden fazla platformda mı yayın yapıyorsun? [Ücretsiz multistrea
 
 ## Platformlar
 
-Her extension **Twitch** ve **Kick** ile çalışır, çoğu **TikTok LIVE** ile de. Yedisi yalnızca Twitch ve Kick içindir: Emote Duvarı, Emote Kombosu, Ban Çekici, Hediye Menüsü, Sosyal Medya, Şimdi Çalıyor ve Yayın Çerçeveleri.
+Her extension **Twitch** ve **Kick** ile çalışır, çoğu **TikTok LIVE** ile de. Sekizi yalnızca Twitch ve Kick içindir: Emote Duvarı, Emote Kombosu, Ban Çekici, Hediye Menüsü, Sosyal Medya, Komut Döngüsü, Şimdi Çalıyor ve Yayın Çerçeveleri.
 
 ### TikTok LIVE
 
@@ -45,6 +45,7 @@ Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar içi
 - **[Yayın Uyarıları](https://extensions.senchabot.com/tr/setup/stream-alerts)** — Her abonelik, hediye abonelik, Bits, Kicks, TikTok hediyesi ve raid için sesli, animasyonlu bir uyarı; Senchabot ile her takip için de.
 - **[Kapanış Jeneriği](https://extensions.senchabot.com/tr/setup/end-credits)** — Twitch, Kick ve TikTok LIVE'da abone olan, Bits, Kicks ya da TikTok hediyesi gönderen, raid atan ve sohbet eden herkes için film tarzı bir jenerik.
 - **[Sosyal Medya](https://extensions.senchabot.com/tr/setup/socials)** — Sosyal medya hesaplarını şık bir animasyonla ekranda sırayla göster.
+- **[Komut Döngüsü](https://extensions.senchabot.com/tr/setup/command-rotator)** — Sohbet komutlarını (!discord, !lurk gibi) şık bir animasyonla, ne işe yaradıklarıyla birlikte ekranda sırayla göster.
 - **[Abone Hedefi](https://extensions.senchabot.com/tr/setup/sub-goal)** — Her abonelik ve hediye abonelikle dolan bir bar, hedefe ulaşınca üstüne kupa iner.
 - **[Şimdi Çalıyor](https://extensions.senchabot.com/tr/setup/now-playing)** — Dinlediğin şarkı, kapak görseliyle; Last.fm üzerinden.
 - **[Yayın Çerçeveleri](https://extensions.senchabot.com/tr/setup/stream-frames)** — Kameran, sohbetin ve yayın ekranın için preset'e göre çizilmiş hazır çerçeveler.
@@ -65,4 +66,5 @@ Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar içi
 - **[Çark](https://extensions.senchabot.com/tr/setup/spin-wheel)** — İzleyiciler çarkı sohbetten !spin ile çevirir. Giriş gerekmez.
 - **[Görev Listesi](https://extensions.senchabot.com/tr/setup/task-list)** — Co-working yayınları için görev listesi: sohbetin !task ile ekler, !done ile tamamlar.
 - **[Yayın Geri Sayımı](https://extensions.senchabot.com/tr/setup/stream-countdown)** — Başlangıç, mola ve bitiş sahnelerin için süreye ya da saate göre bir geri sayım.
+- **[Pomodoro Sayacı](https://extensions.senchabot.com/tr/setup/pomodoro)** — Ders ve co-working yayınları için kendiliğinden sırayla gelen odak turları ve molalar. Modların sohbetten !pomo ile duraklatır, sıradakine geçer ve baştan başlatır.
 - **[Klip Tekrarı](https://extensions.senchabot.com/tr/setup/clip-replay)** — En iyi kliplerin döngüde: sohbet üç klipten sıradakini seçer. Kick klipleri giriş istemez. Twitch klipleri için Dashboard'dan Senchabot girişi gerekir. TikTok'ta klip yok ama TikTok LIVE izleyicilerin de oy verir.

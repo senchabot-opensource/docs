@@ -7,7 +7,7 @@ extensionsSchema: true
 
 # Free Multistream Tools for OBS, Streamlabs, and More
 
-**[Senchabot Extensions](https://extensions.senchabot.com)** are 34 free multistream overlays and tools for **Twitch, Kick and TikTok LIVE**. Each one is a single browser source URL that listens to all your chats at once, so one chat box, one alert box or one poll covers every platform you stream to. They work in **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** and any other streaming app with a browser source. There's nothing to download, no watermark, and most of them need no login.
+**[Senchabot Extensions](https://extensions.senchabot.com)** are 36 free multistream overlays and tools for **Twitch, Kick and TikTok LIVE**. Each one is a single browser source URL that listens to all your chats at once, so one chat box, one alert box or one poll covers every platform you stream to. They work in **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** and any other streaming app with a browser source. There's nothing to download, no watermark, and most of them need no login.
 
 ## What a multistream setup needs
 
@@ -45,7 +45,7 @@ Only OBS Bridge needs OBS Studio itself: it switches scenes and sources through 
 
 ## The tools
 
-All 34 work with Twitch and Kick, and 27 of them with TikTok LIVE too.
+All 36 work with Twitch and Kick, and 28 of them with TikTok LIVE too.
 
 ### Chat
 
@@ -81,6 +81,7 @@ All 34 work with Twitch and Kick, and 27 of them with TikTok LIVE too.
 | [Subathon Timer](https://extensions.senchabot.com/setup/subathon-timer) | A countdown that support pushes back | Yes |
 | [Counter](https://extensions.senchabot.com/setup/counter) | Wins, losses or any count, changed from chat | Yes |
 | [Stream Countdown](https://extensions.senchabot.com/setup/stream-countdown) | A countdown for your starting, break and ending scenes | Yes |
+| [Pomodoro Timer](https://extensions.senchabot.com/setup/pomodoro) | Focus rounds and breaks that take turns, for study and co-working streams | Yes |
 
 ### Chat games and viewer tools
 
@@ -99,6 +100,7 @@ All 34 work with Twitch and Kick, and 27 of them with TikTok LIVE too.
 | Extension | What it does | TikTok LIVE |
 | --- | --- | --- |
 | [Socials](https://extensions.senchabot.com/setup/socials) | Rotates your social media links | No |
+| [Command Rotator](https://extensions.senchabot.com/setup/command-rotator) | Rotates your chat commands, like `!discord` | No |
 | [Now Playing](https://extensions.senchabot.com/setup/now-playing) | The song you're listening to, from Last.fm | No |
 | [Stream Frames](https://extensions.senchabot.com/setup/stream-frames) | Ready-made frames for your camera, chat and screen | No |
 | [Lower Thirds](https://extensions.senchabot.com/setup/lower-thirds) | An animated name and topic bar | Yes |
@@ -117,7 +119,7 @@ All 34 work with Twitch and Kick, and 27 of them with TikTok LIVE too.
 
 ### What are the best free multistream tools for OBS?
 
-A multistream setup needs two things: a way to send your video to every platform, like a restream service or an OBS plugin that adds more outputs, and overlays that read every platform's chat. Senchabot Extensions cover the second part for free, with 34 overlays and tools for Twitch, Kick and TikTok LIVE that each run from one browser source URL.
+A multistream setup needs two things: a way to send your video to every platform, like a restream service or an OBS plugin that adds more outputs, and overlays that read every platform's chat. Senchabot Extensions cover the second part for free, with 36 overlays and tools for Twitch, Kick and TikTok LIVE that each run from one browser source URL.
 
 ### Do Senchabot Extensions work in Streamlabs Desktop?
 
