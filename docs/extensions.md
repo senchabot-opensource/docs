@@ -11,7 +11,7 @@ Streaming to more than one platform at once? [Free multistream tools](/multistre
 
 ## Platforms
 
-Every extension works with **Twitch** and **Kick**, and most of them with **TikTok LIVE** too. Seven are Twitch and Kick only: Emote Wall, Emote Combo, Ban Hammer, Gift Menu, Socials, Now Playing and Stream Frames.
+Every extension works with **Twitch** and **Kick**, and most of them with **TikTok LIVE** too. Eight are Twitch and Kick only: Emote Wall, Emote Combo, Ban Hammer, Gift Menu, Socials, Command Rotator, Now Playing and Stream Frames.
 
 ### TikTok LIVE
 
@@ -45,6 +45,7 @@ The Chat Box already shows YouTube chat. YouTube support for the other extension
 - **[Stream Alerts](https://extensions.senchabot.com/setup/stream-alerts)** — An animated alert with a sound for every sub, gifted sub, Bits, Kicks, TikTok gift and raid, and for every follow with Senchabot.
 - **[End Credits](https://extensions.senchabot.com/setup/end-credits)** — Movie-style credits for everyone who subbed, cheered, raided and chatted on Twitch, Kick and TikTok LIVE.
 - **[Socials](https://extensions.senchabot.com/setup/socials)** — Rotate your social media links with a slick animation.
+- **[Command Rotator](https://extensions.senchabot.com/setup/command-rotator)** — Rotate your chat commands on stream, like !discord and !lurk, one at a time with a few words on what each does.
 - **[Sub Goal](https://extensions.senchabot.com/setup/sub-goal)** — A goal bar that every sub and gifted sub fills, with a trophy when you reach it.
 - **[Now Playing](https://extensions.senchabot.com/setup/now-playing)** — The song you're listening to, with its cover art, read from Last.fm.
 - **[Stream Frames](https://extensions.senchabot.com/setup/stream-frames)** — Ready-made frames for your camera, chat and stream screen, drawn to match your preset.
@@ -65,4 +66,5 @@ The Chat Box already shows YouTube chat. YouTube support for the other extension
 - **[Spin Wheel](https://extensions.senchabot.com/setup/spin-wheel)** — Viewers spin the wheel from chat with !spin. No login needed.
 - **[Task List](https://extensions.senchabot.com/setup/task-list)** — A co-working task list your chat fills with !task and ticks off with !done.
 - **[Stream Countdown](https://extensions.senchabot.com/setup/stream-countdown)** — A countdown for your starting, break and ending scenes, set by length or by clock time.
+- **[Pomodoro Timer](https://extensions.senchabot.com/setup/pomodoro)** — Focus rounds and breaks that take turns by themselves, for study and co-working streams. Your mods pause, skip and reset it from chat with !pomo.
 - **[Clip Replay](https://extensions.senchabot.com/setup/clip-replay)** — Your best clips on a loop: chat votes for the next one out of three. Kick clips need no login; Twitch clips need a Senchabot login from the Dashboard. TikTok has no clips, but your TikTok LIVE viewers vote too.

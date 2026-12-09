@@ -7,7 +7,7 @@ extensionsSchema: true
 
 # Ücretsiz Multistream Araçları: OBS, Streamlabs ve Daha Fazlası
 
-**[Senchabot Extensions](https://extensions.senchabot.com/tr)**, **Twitch, Kick ve TikTok LIVE** için 34 ücretsiz multistream overlay'i ve aracıdır. Her biri tek bir tarayıcı kaynağı URL'sidir ve bütün sohbetlerini aynı anda dinler. Böylece tek bir sohbet kutusu, tek bir uyarı kutusu ya da tek bir anket yayın yaptığın her platformu kapsar. **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** ve tarayıcı kaynağı olan her yayın programında çalışır. İndirecek bir şey yok, filigran yok ve çoğu giriş istemez.
+**[Senchabot Extensions](https://extensions.senchabot.com/tr)**, **Twitch, Kick ve TikTok LIVE** için 36 ücretsiz multistream overlay'i ve aracıdır. Her biri tek bir tarayıcı kaynağı URL'sidir ve bütün sohbetlerini aynı anda dinler. Böylece tek bir sohbet kutusu, tek bir uyarı kutusu ya da tek bir anket yayın yaptığın her platformu kapsar. **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** ve tarayıcı kaynağı olan her yayın programında çalışır. İndirecek bir şey yok, filigran yok ve çoğu giriş istemez.
 
 ## Çoklu yayın kurulumunda neler gerekir
 
@@ -45,7 +45,7 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 
 ## Araçlar
 
-34'ünün hepsi Twitch ve Kick ile çalışır, 27'si TikTok LIVE ile de.
+36'sının hepsi Twitch ve Kick ile çalışır, 28'i TikTok LIVE ile de.
 
 ### Sohbet
 
@@ -81,6 +81,7 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 | [Subathon Timer](https://extensions.senchabot.com/tr/setup/subathon-timer) | Destek geldikçe uzayan bir geri sayım | Evet |
 | [Sayaç](https://extensions.senchabot.com/tr/setup/counter) | Galibiyetler, mağlubiyetler ya da istediğin her sayı; sohbetten değişir | Evet |
 | [Yayın Geri Sayımı](https://extensions.senchabot.com/tr/setup/stream-countdown) | Başlangıç, mola ve bitiş sahnelerin için bir geri sayım | Evet |
+| [Pomodoro Sayacı](https://extensions.senchabot.com/tr/setup/pomodoro) | Ders ve co-working yayınları için sırayla gelen odak turları ve molalar | Evet |
 
 ### Sohbet oyunları ve izleyici araçları
 
@@ -99,6 +100,7 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 | Extension | Ne yapar | TikTok LIVE |
 | --- | --- | --- |
 | [Sosyal Medya](https://extensions.senchabot.com/tr/setup/socials) | Sosyal medya hesaplarını sırayla gösterir | Hayır |
+| [Komut Döngüsü](https://extensions.senchabot.com/tr/setup/command-rotator) | Sohbet komutlarını (`!discord` gibi) sırayla gösterir | Hayır |
 | [Şimdi Çalıyor](https://extensions.senchabot.com/tr/setup/now-playing) | Dinlediğin şarkı, Last.fm üzerinden | Hayır |
 | [Yayın Çerçeveleri](https://extensions.senchabot.com/tr/setup/stream-frames) | Kameran, sohbetin ve ekranın için hazır çerçeveler | Hayır |
 | [Alt Bant](https://extensions.senchabot.com/tr/setup/lower-thirds) | Adını ve konuyu gösteren animasyonlu bir bant | Evet |
@@ -117,7 +119,7 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 
 ### OBS için en iyi ücretsiz multistream araçları hangileri?
 
-Çoklu yayın kurulumunda iki şey gerekir: görüntünü her platforma gönderen bir yol, örneğin bir yeniden yayın hizmeti ya da OBS'e ek çıkış ekleyen bir eklenti, bir de her platformun sohbetini okuyan overlay'ler. Senchabot Extensions ikinci kısmı ücretsiz karşılar: Twitch, Kick ve TikTok LIVE için her biri tek bir tarayıcı kaynağı URL'siyle çalışan 34 overlay ve araç.
+Çoklu yayın kurulumunda iki şey gerekir: görüntünü her platforma gönderen bir yol, örneğin bir yeniden yayın hizmeti ya da OBS'e ek çıkış ekleyen bir eklenti, bir de her platformun sohbetini okuyan overlay'ler. Senchabot Extensions ikinci kısmı ücretsiz karşılar: Twitch, Kick ve TikTok LIVE için her biri tek bir tarayıcı kaynağı URL'siyle çalışan 36 overlay ve araç.
 
 ### Senchabot Extensions Streamlabs Desktop'ta çalışır mı?
 
