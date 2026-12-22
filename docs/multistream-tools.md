@@ -7,7 +7,7 @@ extensionsSchema: true
 
 # Free Multistream Tools for OBS, Streamlabs, and More
 
-**[Senchabot Extensions](https://extensions.senchabot.com)** are 36 free multistream overlays and tools for **Twitch, Kick and TikTok LIVE**. Each one is a single browser source URL that listens to all your chats at once, so one chat box, one alert box or one poll covers every platform you stream to. They work in **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** and any other streaming app with a browser source. There's nothing to download, no watermark, and most of them need no login.
+**[Senchabot Extensions](https://extensions.senchabot.com)** are 37 free multistream overlays and tools for **Twitch, Kick and TikTok LIVE**. Each one is a single browser source URL that listens to all your chats at once, so one chat box, one alert box or one poll covers every platform you stream to. They work in **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** and any other streaming app with a browser source. There's nothing to download, no watermark, and most of them need no login.
 
 ## What a multistream setup needs
 
@@ -41,11 +41,11 @@ Only OBS Bridge needs OBS Studio itself: it switches scenes and sources through 
 - **Twitch and Kick** are read straight from your public chat. Type your channel names; there's no account to connect.
 - **TikTok LIVE** comes through Senchabot's TikTok bot, because a browser can't read TikTok LIVE. Link your TikTok channel in the [Senchabot Dashboard](https://senchabot.com) and open the extension from its Tools page. TikTok gifts count their coins like Bits and Kicks, and a TikTok sub counts like a Twitch sub.
 - **YouTube**: the Chat Box already shows YouTube chat. YouTube support for the other extensions is planned.
-- Chat commands like `!join`, `!spin` or `!tug` work from whichever chat your viewers and mods are in.
+- Chat commands like `!join`, `!spin`, `!tug` or `!jump` work from whichever chat your viewers and mods are in.
 
 ## The tools
 
-All 36 work with Twitch and Kick, and 28 of them with TikTok LIVE too.
+All 37 work with Twitch and Kick, and 29 of them with TikTok LIVE too.
 
 ### Chat
 
@@ -89,9 +89,10 @@ All 36 work with Twitch and Kick, and 28 of them with TikTok LIVE too.
 | --- | --- | --- |
 | [Chat Poll](https://extensions.senchabot.com/setup/chat-poll) | Chat votes by typing a number | Yes |
 | [Viewer Queue](https://extensions.senchabot.com/setup/viewer-queue) | Viewers type `!join` to play with you; mods call them up with `!next` | Yes |
-| [Raffle](https://extensions.senchabot.com/setup/raffle) | Viewers join with a keyword and you draw the winner | Yes |
+| [Raffle](https://extensions.senchabot.com/setup/raffle) | Viewers join with a keyword; draw the winner or spin a wheel, then export to Excel | Yes |
 | [Spin Wheel](https://extensions.senchabot.com/setup/spin-wheel) | Viewers spin the wheel with `!spin` | Yes |
 | [Tug-of-War](https://extensions.senchabot.com/setup/tug-of-war) | Two chats, subs against everyone else, or two teams pull a rope | Yes |
+| [Parachute Jump](https://extensions.senchabot.com/setup/parachute-jump) | The `!jump` command game: viewers parachute onto a moving platform, `!atla` works too | Yes |
 | [Task List](https://extensions.senchabot.com/setup/task-list) | A co-working task list chat fills with `!task` | Yes |
 | [Clip Replay](https://extensions.senchabot.com/setup/clip-replay) | Your best clips on a loop, with chat voting for the next one | Yes, for votes |
 
@@ -113,13 +114,12 @@ All 36 work with Twitch and Kick, and 28 of them with TikTok LIVE too.
 - **Free, no watermark.** What you see in the preview is what shows up on stream.
 - **Nothing to download.** Each extension is a web page, and its settings live in its URL.
 - **No account to start.** Twitch and Kick need only your channel names. A free Senchabot account is needed only for follows, YouTube chat, TikTok LIVE and Twitch clips in Clip Replay.
-- **Open source.** The code is on [GitHub](https://github.com/senchabot-opensource/monorepo).
 
 ## Frequently asked questions
 
 ### What are the best free multistream tools for OBS?
 
-A multistream setup needs two things: a way to send your video to every platform, like a restream service or an OBS plugin that adds more outputs, and overlays that read every platform's chat. Senchabot Extensions cover the second part for free, with 36 overlays and tools for Twitch, Kick and TikTok LIVE that each run from one browser source URL.
+A multistream setup needs two things: a way to send your video to every platform, like a restream service or an OBS plugin that adds more outputs, and overlays that read every platform's chat. Senchabot Extensions cover the second part for free, with 37 overlays and tools for Twitch, Kick and TikTok LIVE that each run from one browser source URL.
 
 ### Do Senchabot Extensions work in Streamlabs Desktop?
 

@@ -38,6 +38,7 @@ Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar içi
 - **[Hediye Menüsü](https://extensions.senchabot.com/tr/setup/gift-menu)** — Hediye aboneliklerin karşılığında ne yapacağını gösteren menün, örneğin 5 hediyeye 10 şınav. Her hediye ulaştığı satırı hediye edenin adıyla yakar ve borç listesine girer; modların yapılanları !menu ile listeden çıkarır.
 - **[Hype Ölçer](https://extensions.senchabot.com/tr/setup/hype-meter)** — Abonelikler, hediye abonelikler, Bits, Kicks ve raid'ler, hype sürdükçe seviye atlayan bir barı doldurur.
 - **[Halat Çekme](https://extensions.senchabot.com/tr/setup/tug-of-war)** — İki sohbetin (Twitch, Kick ya da TikTok LIVE), abonelerinle diğer herkes ya da iki izleyici takımı yayında birbirine karşı halat çeker; her turun sonucu skora yazılır.
+- **[Paraşüt Atlayışı](https://extensions.senchabot.com/tr/setup/parachute-jump)** — `!atla` komutuyla oynanan sohbet oyunu (`!jump` da çalışır): izleyiciler komutu Twitch, Kick ya da TikTok LIVE sohbetine yazar, paraşütle iner ve hareketli platforma konmaya çalışır. İniş 1 ile 100 arası puan alır, en iyileri ekrandaki listeye girer.
 - **[Sub Sprout](https://extensions.senchabot.com/tr/setup/sub-growing-plant)** — Her yeni abonelikle biraz daha büyüyen bir yayın bitkisi.
 - **[Takipçi Hedefi](https://extensions.senchabot.com/tr/setup/follower-goal)** — Her yeni takipçiyle gerçek zamanlı dolan bir bar, hedefe ulaşınca üstüne kupa iner. Kurulum sayfasını [Senchabot Dashboard](https://senchabot.com) üzerinden açarsın.
 - **[Bits & Kicks Hedefi](https://extensions.senchabot.com/tr/setup/bits-goal)** — Her Bits cheer'ı, Kicks hediyesi ve TikTok hediyesiyle dolan, sonunda kupa inen hedef barı.
@@ -58,7 +59,7 @@ Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar içi
 - **[Sohbet Anketi](https://extensions.senchabot.com/tr/setup/chat-poll)** — Sohbet numara yazarak oy verir, barlar canlı dolar, sonunda kazanan çıkar.
 - **[İzleyici Sırası](https://extensions.senchabot.com/tr/setup/viewer-queue)** — İzleyiciler seninle oynamak için !join yazarak sıraya girer, modların da onları !next ile oyuna çağırır.
 - **[Öne Çıkan Mesaj](https://extensions.senchabot.com/tr/setup/featured-message)** — Twitch, Kick ya da TikTok LIVE sohbetinden bir izleyicinin mesajını ya da sorusunu ekrana çıkar.
-- **[Çekiliş](https://extensions.senchabot.com/tr/setup/raffle)** — İzleyiciler !join gibi bir komutla katılır, kazananı sen çekersin.
+- **[Çekiliş](https://extensions.senchabot.com/tr/setup/raffle)** — İzleyiciler !join yazarak katılır; sen kazananı tek tıkla ya da çarkı çevirerek seçer, listeyi Excel'e aktarırsın.
 - **[Subathon Timer](https://extensions.senchabot.com/tr/setup/subathon-timer)** — Abonelik, hediye abonelik, Bits, Kicks ve TikTok hediyeleri geldikçe uzayan bir geri sayım. Can barı, saat ya da halka.
 - **[Sayaç](https://extensions.senchabot.com/tr/setup/counter)** — Yayınında galibiyetler, mağlubiyetler ya da istediğin her sayı. Modların sohbetten değiştirir.
 - **[Hedef Listesi](https://extensions.senchabot.com/tr/setup/goal-list)** — Modlarının sohbetten tamamlandı diye işaretlediği abone, Bits, Kicks ve takipçi hedefleri.
