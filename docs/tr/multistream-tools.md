@@ -7,7 +7,7 @@ extensionsSchema: true
 
 # Ücretsiz Multistream Araçları: OBS, Streamlabs ve Daha Fazlası
 
-**[Senchabot Extensions](https://extensions.senchabot.com/tr)**, **Twitch, Kick ve TikTok LIVE** için 36 ücretsiz multistream overlay'i ve aracıdır. Her biri tek bir tarayıcı kaynağı URL'sidir ve bütün sohbetlerini aynı anda dinler. Böylece tek bir sohbet kutusu, tek bir uyarı kutusu ya da tek bir anket yayın yaptığın her platformu kapsar. **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** ve tarayıcı kaynağı olan her yayın programında çalışır. İndirecek bir şey yok, filigran yok ve çoğu giriş istemez.
+**[Senchabot Extensions](https://extensions.senchabot.com/tr)**, **Twitch, Kick ve TikTok LIVE** için 37 ücretsiz multistream overlay'i ve aracıdır. Her biri tek bir tarayıcı kaynağı URL'sidir ve bütün sohbetlerini aynı anda dinler. Böylece tek bir sohbet kutusu, tek bir uyarı kutusu ya da tek bir anket yayın yaptığın her platformu kapsar. **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** ve tarayıcı kaynağı olan her yayın programında çalışır. İndirecek bir şey yok, filigran yok ve çoğu giriş istemez.
 
 ## Çoklu yayın kurulumunda neler gerekir
 
@@ -41,11 +41,11 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 - **Twitch ve Kick** doğrudan herkese açık sohbetinden okunur. Kanal adlarını yazman yeter, bağlanacak bir hesap yok.
 - **TikTok LIVE**, Senchabot'un TikTok botu üzerinden gelir, çünkü tarayıcılar TikTok LIVE'ı okuyamaz. TikTok kanalını [Senchabot Dashboard](https://senchabot.com) üzerinden bağla ve extension'ı oradaki Araçlar sayfasından aç. TikTok hediyeleri coin değerleriyle Bits ve Kicks gibi sayılır, TikTok aboneliği de Twitch aboneliği gibi sayılır.
 - **YouTube**: Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar için YouTube desteği planlanıyor.
-- `!join`, `!spin` ya da `!tug` gibi sohbet komutları, izleyicilerin ve modların hangi sohbetteyse oradan çalışır.
+- `!join`, `!spin`, `!tug` ya da `!atla` gibi sohbet komutları, izleyicilerin ve modların hangi sohbetteyse oradan çalışır.
 
 ## Araçlar
 
-36'sının hepsi Twitch ve Kick ile çalışır, 28'i TikTok LIVE ile de.
+37'sinin hepsi Twitch ve Kick ile çalışır, 29'u TikTok LIVE ile de.
 
 ### Sohbet
 
@@ -89,9 +89,10 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 | --- | --- | --- |
 | [Sohbet Anketi](https://extensions.senchabot.com/tr/setup/chat-poll) | Sohbet numara yazarak oy verir | Evet |
 | [İzleyici Sırası](https://extensions.senchabot.com/tr/setup/viewer-queue) | İzleyiciler seninle oynamak için `!join` yazar, modların `!next` ile çağırır | Evet |
-| [Çekiliş](https://extensions.senchabot.com/tr/setup/raffle) | İzleyiciler bir komutla katılır, kazananı sen çekersin | Evet |
+| [Çekiliş](https://extensions.senchabot.com/tr/setup/raffle) | İzleyiciler bir komutla katılır; sen kazananı tek tıkla ya da çarkla seçer, listeyi Excel'e aktarırsın | Evet |
 | [Çark](https://extensions.senchabot.com/tr/setup/spin-wheel) | İzleyiciler çarkı `!spin` ile çevirir | Evet |
 | [Halat Çekme](https://extensions.senchabot.com/tr/setup/tug-of-war) | İki sohbet, abonelerinle diğer herkes ya da iki takım halat çeker | Evet |
+| [Paraşüt Atlayışı](https://extensions.senchabot.com/tr/setup/parachute-jump) | `!atla` komutuyla oynanan oyun: izleyiciler paraşütle hareketli platforma iner, `!jump` da çalışır | Evet |
 | [Görev Listesi](https://extensions.senchabot.com/tr/setup/task-list) | Sohbetin `!task` ile doldurduğu bir co-working görev listesi | Evet |
 | [Klip Tekrarı](https://extensions.senchabot.com/tr/setup/clip-replay) | En iyi kliplerin döngüde, sıradakini sohbet oylar | Evet, oylama için |
 
@@ -113,13 +114,12 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 - **Ücretsiz, filigran yok.** Önizlemede ne görüyorsan yayında da o çıkar.
 - **İndirecek bir şey yok.** Her extension bir web sayfasıdır, ayarları da URL'sinde durur.
 - **Başlamak için hesap gerekmez.** Twitch ve Kick için kanal adların yeter. Ücretsiz bir Senchabot hesabı yalnızca takipler, YouTube sohbeti, TikTok LIVE ve Klip Tekrarı'ndaki Twitch klipleri için gerekir.
-- **Açık kaynak.** Kodu [GitHub](https://github.com/senchabot-opensource/monorepo) üzerinde.
 
 ## Sıkça sorulan sorular
 
 ### OBS için en iyi ücretsiz multistream araçları hangileri?
 
-Çoklu yayın kurulumunda iki şey gerekir: görüntünü her platforma gönderen bir yol, örneğin bir yeniden yayın hizmeti ya da OBS'e ek çıkış ekleyen bir eklenti, bir de her platformun sohbetini okuyan overlay'ler. Senchabot Extensions ikinci kısmı ücretsiz karşılar: Twitch, Kick ve TikTok LIVE için her biri tek bir tarayıcı kaynağı URL'siyle çalışan 36 overlay ve araç.
+Çoklu yayın kurulumunda iki şey gerekir: görüntünü her platforma gönderen bir yol, örneğin bir yeniden yayın hizmeti ya da OBS'e ek çıkış ekleyen bir eklenti, bir de her platformun sohbetini okuyan overlay'ler. Senchabot Extensions ikinci kısmı ücretsiz karşılar: Twitch, Kick ve TikTok LIVE için her biri tek bir tarayıcı kaynağı URL'siyle çalışan 37 overlay ve araç.
 
 ### Senchabot Extensions Streamlabs Desktop'ta çalışır mı?
 

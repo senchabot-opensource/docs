@@ -38,6 +38,7 @@ The Chat Box already shows YouTube chat. YouTube support for the other extension
 - **[Gift Menu](https://extensions.senchabot.com/setup/gift-menu)** — Your menu of what gifted subs get, like 5 gifts for 10 push-ups. Each gift lights up its line with the gifter's name and goes on an owed list your mods tick off with !menu.
 - **[Hype Meter](https://extensions.senchabot.com/setup/hype-meter)** — Subs, gifted subs, Bits, Kicks and raids fill a bar on stream that levels up while the hype lasts.
 - **[Tug-of-War](https://extensions.senchabot.com/setup/tug-of-war)** — Two of your chats (Twitch, Kick or TikTok LIVE), your subs against everyone else, or two teams of viewers pull a rope on stream, round after round.
+- **[Parachute Jump](https://extensions.senchabot.com/setup/parachute-jump)** — The `!jump` command chat game, also played with `!atla`: viewers type it in Twitch, Kick or TikTok LIVE chat, drop in on a parachute and try to land on a moving platform for 1 to 100 points and a place on the best-landings list.
 - **[Sub Sprout](https://extensions.senchabot.com/setup/sub-growing-plant)** — A plant on your stream that grows a little with every new sub.
 - **[Follower Goal](https://extensions.senchabot.com/setup/follower-goal)** — A goal bar that every new follow fills in real time, with a trophy when you reach it. Open its setup page from the [Senchabot Dashboard](https://senchabot.com).
 - **[Bits & Kicks Goal](https://extensions.senchabot.com/setup/bits-goal)** — A goal bar that every Bits cheer, Kicks gift and TikTok gift fills, with a trophy at the end.
@@ -58,7 +59,7 @@ The Chat Box already shows YouTube chat. YouTube support for the other extension
 - **[Chat Poll](https://extensions.senchabot.com/setup/chat-poll)** — A poll your chat votes in by typing a number, with live bars and a winner.
 - **[Viewer Queue](https://extensions.senchabot.com/setup/viewer-queue)** — Viewers type !join to get in line to play with you, and your mods call them up with !next.
 - **[Featured Message](https://extensions.senchabot.com/setup/featured-message)** — Put a viewer's message or question on screen, from Twitch, Kick or TikTok LIVE chat.
-- **[Raffle](https://extensions.senchabot.com/setup/raffle)** — Viewers join with a chat keyword like !join, and you draw the winner.
+- **[Raffle](https://extensions.senchabot.com/setup/raffle)** — Viewers join with !join in chat, and you draw the winner or spin a wheel, then export the list to Excel.
 - **[Subathon Timer](https://extensions.senchabot.com/setup/subathon-timer)** — A countdown that subs, gifted subs, Bits, Kicks and TikTok gifts push back. Health bar, clock or ring.
 - **[Counter](https://extensions.senchabot.com/setup/counter)** — Wins, losses or any count on your stream. Your mods change it from chat.
 - **[Goal List](https://extensions.senchabot.com/setup/goal-list)** — Sub, Bits, Kicks and follower goals your mods tick off from chat.
