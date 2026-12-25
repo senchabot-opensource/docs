@@ -534,6 +534,18 @@ export default defineConfig({
             ]
           },
           {
+            text: 'Stream Manager',
+            link: '/stream-manager'
+          },
+          {
+            text: 'Dynamic Overlay',
+            link: '/dynamic-overlay'
+          },
+          {
+            text: 'Coin Economy',
+            link: '/coin-economy'
+          },
+          {
             text: 'Extensions',
             link: '/extensions'
           },
@@ -742,6 +754,18 @@ export default defineConfig({
                 link: '/tr/kick-bot/variables'
               }
             ]
+          },
+          {
+            text: 'Yayın Yöneticisi',
+            link: '/tr/stream-manager'
+          },
+          {
+            text: 'Dinamik Overlay',
+            link: '/tr/dynamic-overlay'
+          },
+          {
+            text: 'Coin Ekonomisi',
+            link: '/tr/coin-economy'
           },
           {
             text: 'Extensions',

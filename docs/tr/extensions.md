@@ -23,9 +23,13 @@ Tarayıcılar TikTok LIVE'ı okuyamaz; onu Senchabot'un TikTok botu okur ve akta
 
 Adım adım kurulum: [TikTok LIVE overlay rehberi](https://extensions.senchabot.com/tr/guides/tiktok-live-overlays).
 
+Dikey TikTok LIVE yayınları için [Dinamik Overlay](/tr/dynamic-overlay)'de bu widget'ları koyabileceğin dikey tuvaller (1080 × 1920) var. [Yayın Yöneticisi](/tr/stream-manager) de TikTok LIVE chat'ini, izleyici sayısını, takipleri ve hediyeleri Twitch ve Kick'in yanında gösterir.
+
 ### YouTube
 
 Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar için YouTube desteği planlanıyor.
+
+Senchabot, extension'ların dışında YouTube ile daha fazlasını yapar: [Yayın Yöneticisi](/tr/stream-manager) YouTube chat'ini okur, mesajlarını gönderir ve moderasyon yapar; [Dinamik Overlay](/tr/dynamic-overlay) de YouTube videolarını, Shorts'ları ve canlı yayınları yayınında oynatır.
 
 ## Overlay'ler
 
@@ -42,6 +46,7 @@ Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar içi
 - **[Sub Sprout](https://extensions.senchabot.com/tr/setup/sub-growing-plant)** — Her yeni abonelikle biraz daha büyüyen bir yayın bitkisi.
 - **[Takipçi Hedefi](https://extensions.senchabot.com/tr/setup/follower-goal)** — Her yeni takipçiyle gerçek zamanlı dolan bir bar, hedefe ulaşınca üstüne kupa iner. Kurulum sayfasını [Senchabot Dashboard](https://senchabot.com) üzerinden açarsın.
 - **[Bits & Kicks Hedefi](https://extensions.senchabot.com/tr/setup/bits-goal)** — Her Bits cheer'ı, Kicks hediyesi ve TikTok hediyesiyle dolan, sonunda kupa inen hedef barı.
+- **[Destek Hedefi](https://extensions.senchabot.com/tr/setup/support-goal)** — Aboneliklerin, Bits'in ve Kicks'in birlikte doldurduğu tek bir hedef barı. Neyin ne kadar sayılacağını sen belirlersin.
 - **[Destekçi Sıralaması](https://extensions.senchabot.com/tr/setup/top-supporters)** — Twitch, Kick ve TikTok LIVE'da en çok hediye ve cheer gönderenler ya da son gelen abonelik, hediye, cheer ve raid.
 - **[Yayın Uyarıları](https://extensions.senchabot.com/tr/setup/stream-alerts)** — Her abonelik, hediye abonelik, Bits, Kicks, TikTok hediyesi ve raid için sesli, animasyonlu bir uyarı; Senchabot ile her takip için de.
 - **[Kapanış Jeneriği](https://extensions.senchabot.com/tr/setup/end-credits)** — Twitch, Kick ve TikTok LIVE'da abone olan, Bits, Kicks ya da TikTok hediyesi gönderen, raid atan ve sohbet eden herkes için film tarzı bir jenerik.
@@ -51,6 +56,8 @@ Sohbet Kutusu YouTube sohbetini şimdiden gösteriyor. Diğer extension'lar içi
 - **[Şimdi Çalıyor](https://extensions.senchabot.com/tr/setup/now-playing)** — Dinlediğin şarkı, kapak görseliyle; Last.fm üzerinden.
 - **[Yayın Çerçeveleri](https://extensions.senchabot.com/tr/setup/stream-frames)** — Kameran, sohbetin ve yayın ekranın için preset'e göre çizilmiş hazır çerçeveler.
 - **[Alt Bant](https://extensions.senchabot.com/tr/setup/lower-thirds)** — Yayınının köşesinde adını ve konuyu gösteren, satırları sırayla değişen animasyonlu bir bant.
+- **[Kar Yağışı](https://extensions.senchabot.com/tr/setup/snowfall)** — Yağan, biriken, eriyen ve buza dönüşen kar, yanında bir yılbaşı ağacıyla.
+- **[Evcil Hayvanlar](https://extensions.senchabot.com/tr/setup/pets)** — Kamp ateşinin başında acıkan kediler; izleyicilerin onları Bits ve Kicks ile besler.
 - **[IRL HUD Overlay](https://extensions.senchabot.com/tr/setup/irl-hud)** — IRL yayınlar için oyun tarzı HUD: abonelik, hediye, cheer ve raid'ler para ekler; görevler ve mini harita da var.
 - **[Hava Durumu](https://extensions.senchabot.com/tr/setup/weather)** — IRL yayınında seçtiğin her yerin canlı hava durumu: simge, sıcaklık ve tahmin.
 

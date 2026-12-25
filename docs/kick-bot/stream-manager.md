@@ -27,3 +27,6 @@ Live/offline indicator, uptime counter, session chatters and message counts, rec
 
 ## Give your mods access
 No password sharing: **Dashboard → Kick → `<channel>` → Settings → Moderators**, search a username, **Add**, revoke anytime. Your channel lands under **Channels I Moderate** in their switcher, and in Stream Manager they pick you from **Select Streamer** to moderate, track, and retitle on your behalf.
+
+## YouTube and TikTok LIVE too
+The same Stream Manager also brings in **YouTube**, where it reads your chat, sends your messages and moderates, and **TikTok LIVE**, where it reads your chat and shows the viewer count, follows and gifts. One message can go to Twitch, Kick and YouTube at once. See [Stream Manager for Twitch, Kick, YouTube and TikTok LIVE](/stream-manager).
