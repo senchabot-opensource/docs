@@ -27,3 +27,6 @@ Canlı/çevrimdışı göstergesi, yayın süresi sayacı, oturum sohbetçi ve m
 
 ## Moderatörlerine erişim ver
 Şifre paylaşmak yok: **Panel → Twitch → `<kanal>` → Ayarlar → Moderatörler**, kullanıcı adını ara, **Ekle**, dilediğin zaman geri al. Kanalın, onların menüsünde **Moderatörlük Yaptığım Kanallar** altına düşer; Yayın Yöneticisi'nde **Yayıncı Seç** menüsünden seni seçip senin adına modere eder, takip eder, başlığı güncellerler.
+
+## YouTube ve TikTok LIVE da var
+Aynı Yayın Yöneticisi **YouTube**'u da getirir: chat'ini okur, mesajlarını gönderir ve moderasyon yapar. **TikTok LIVE**'da chat'ini okur; izleyici sayısını, takipleri ve hediyeleri gösterir. Tek bir mesaj Twitch, Kick ve YouTube'a birlikte gidebilir. Ayrıntılar: [Twitch, Kick, YouTube ve TikTok LIVE için Yayın Yöneticisi](/tr/stream-manager).

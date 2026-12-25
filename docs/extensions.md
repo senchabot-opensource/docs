@@ -23,9 +23,13 @@ A browser can't read TikTok LIVE, so Senchabot's TikTok bot reads it and passes 
 
 Step by step: [TikTok LIVE overlays guide](https://extensions.senchabot.com/guides/tiktok-live-overlays).
 
+For vertical TikTok LIVE streams, the [Dynamic Overlay](/dynamic-overlay) has portrait canvases (1080 × 1920) that hold these widgets, and the [Stream Manager](/stream-manager) shows your TikTok LIVE chat, viewer count, follows and gifts next to Twitch and Kick.
+
 ### YouTube
 
 The Chat Box already shows YouTube chat. YouTube support for the other extensions is planned.
+
+Senchabot does more with YouTube outside the extensions: the [Stream Manager](/stream-manager) reads your YouTube chat, sends your messages to it and moderates, and the [Dynamic Overlay](/dynamic-overlay) plays YouTube videos, Shorts and live streams on your stream.
 
 ## Overlays
 
@@ -42,6 +46,7 @@ The Chat Box already shows YouTube chat. YouTube support for the other extension
 - **[Sub Sprout](https://extensions.senchabot.com/setup/sub-growing-plant)** — A plant on your stream that grows a little with every new sub.
 - **[Follower Goal](https://extensions.senchabot.com/setup/follower-goal)** — A goal bar that every new follow fills in real time, with a trophy when you reach it. Open its setup page from the [Senchabot Dashboard](https://senchabot.com).
 - **[Bits & Kicks Goal](https://extensions.senchabot.com/setup/bits-goal)** — A goal bar that every Bits cheer, Kicks gift and TikTok gift fills, with a trophy at the end.
+- **[Support Goal](https://extensions.senchabot.com/setup/support-goal)** — One goal bar that subs, Bits and Kicks fill together. You pick what counts and how much.
 - **[Top Supporters](https://extensions.senchabot.com/setup/top-supporters)** — Your top gifters and cheerers from Twitch, Kick and TikTok LIVE, or your latest sub, gift, cheer and raid.
 - **[Stream Alerts](https://extensions.senchabot.com/setup/stream-alerts)** — An animated alert with a sound for every sub, gifted sub, Bits, Kicks, TikTok gift and raid, and for every follow with Senchabot.
 - **[End Credits](https://extensions.senchabot.com/setup/end-credits)** — Movie-style credits for everyone who subbed, cheered, raided and chatted on Twitch, Kick and TikTok LIVE.
@@ -51,6 +56,8 @@ The Chat Box already shows YouTube chat. YouTube support for the other extension
 - **[Now Playing](https://extensions.senchabot.com/setup/now-playing)** — The song you're listening to, with its cover art, read from Last.fm.
 - **[Stream Frames](https://extensions.senchabot.com/setup/stream-frames)** — Ready-made frames for your camera, chat and stream screen, drawn to match your preset.
 - **[Lower Thirds](https://extensions.senchabot.com/setup/lower-thirds)** — An animated name and topic bar for a corner of your stream, with lines that take turns.
+- **[Snowfall](https://extensions.senchabot.com/setup/snowfall)** — Falling snow that piles up, melts and turns to ice, with a Christmas tree.
+- **[Pets](https://extensions.senchabot.com/setup/pets)** — Cats by a campfire that get hungry, fed by your viewers with Bits and Kicks.
 - **[IRL HUD Overlay](https://extensions.senchabot.com/setup/irl-hud)** — A game-style HUD for IRL streams: subs, gifts, cheers and raids add cash, with quests and a mini-map.
 - **[Weather](https://extensions.senchabot.com/setup/weather)** — The live weather on your IRL stream for any place you pick, with an icon, the temperature and a forecast.
 

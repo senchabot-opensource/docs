@@ -7,7 +7,7 @@ extensionsSchema: true
 
 # Free Multistream Tools for OBS, Streamlabs, and More
 
-**[Senchabot Extensions](https://extensions.senchabot.com)** are 37 free multistream overlays and tools for **Twitch, Kick and TikTok LIVE**. Each one is a single browser source URL that listens to all your chats at once, so one chat box, one alert box or one poll covers every platform you stream to. They work in **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** and any other streaming app with a browser source. There's nothing to download, no watermark, and most of them need no login.
+**[Senchabot Extensions](https://extensions.senchabot.com)** are 40 free multistream overlays and tools for **Twitch, Kick and TikTok LIVE**. Each one is a single browser source URL that listens to all your chats at once, so one chat box, one alert box or one poll covers every platform you stream to. They work in **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** and any other streaming app with a browser source. There's nothing to download, no watermark, and most of them need no login.
 
 ## What a multistream setup needs
 
@@ -45,7 +45,7 @@ Only OBS Bridge needs OBS Studio itself: it switches scenes and sources through 
 
 ## The tools
 
-All 37 work with Twitch and Kick, and 29 of them with TikTok LIVE too.
+All 40 work with Twitch and Kick, and 32 of them with TikTok LIVE too.
 
 ### Chat
 
@@ -77,6 +77,7 @@ All 37 work with Twitch and Kick, and 29 of them with TikTok LIVE too.
 | [Sub Goal](https://extensions.senchabot.com/setup/sub-goal) | A goal bar for subs and gifted subs | Yes |
 | [Follower Goal](https://extensions.senchabot.com/setup/follower-goal) | A goal bar for new follows, opened from the Senchabot Dashboard | Yes |
 | [Bits & Kicks Goal](https://extensions.senchabot.com/setup/bits-goal) | A goal bar for Bits, Kicks and TikTok gifts | Yes |
+| [Support Goal](https://extensions.senchabot.com/setup/support-goal) | One goal bar that subs, Bits and Kicks fill together | Yes |
 | [Goal List](https://extensions.senchabot.com/setup/goal-list) | Several goals your mods tick off from chat | Yes |
 | [Subathon Timer](https://extensions.senchabot.com/setup/subathon-timer) | A countdown that support pushes back | Yes |
 | [Counter](https://extensions.senchabot.com/setup/counter) | Wins, losses or any count, changed from chat | Yes |
@@ -105,9 +106,19 @@ All 37 work with Twitch and Kick, and 29 of them with TikTok LIVE too.
 | [Now Playing](https://extensions.senchabot.com/setup/now-playing) | The song you're listening to, from Last.fm | No |
 | [Stream Frames](https://extensions.senchabot.com/setup/stream-frames) | Ready-made frames for your camera, chat and screen | No |
 | [Lower Thirds](https://extensions.senchabot.com/setup/lower-thirds) | An animated name and topic bar | Yes |
+| [Snowfall](https://extensions.senchabot.com/setup/snowfall) | Falling snow that piles up and melts, with a Christmas tree | Yes |
+| [Pets](https://extensions.senchabot.com/setup/pets) | Cats by a campfire that viewers feed with Bits and Kicks | Yes |
 | [IRL HUD Overlay](https://extensions.senchabot.com/setup/irl-hud) | A game-style HUD for IRL streams, with quests and a mini-map | Yes |
 | [Weather](https://extensions.senchabot.com/setup/weather) | The live weather for any place you pick | Yes |
 | [OBS Bridge](https://extensions.senchabot.com/setup/obs-bridge) | Switch OBS scenes and sources from chat | Yes |
+
+## Run the whole stream from one place
+
+The overlays are one half of a multistream setup. Senchabot covers the rest from one free account:
+
+- **[Stream Manager](/stream-manager).** Twitch, Kick, YouTube and TikTok LIVE chat in one window. Send one message to Twitch, Kick and YouTube at once, moderate all three, change your Twitch and Kick title together, and follow TikTok LIVE chat, viewers, follows and gifts.
+- **[Dynamic Overlay](/dynamic-overlay).** One OBS browser source per canvas that you and your mods fill live: YouTube videos, Kick clips, images, texts and these widgets. A landscape canvas for Twitch, Kick and YouTube and a portrait one for TikTok LIVE and YouTube Shorts, so a horizontal and a vertical stream can run at the same time.
+- **[Coin economy](/coin-economy).** Loyalty points for your Twitch and Kick chats: viewers earn coins by chatting and spend them in your shop or on quests.
 
 ## Free, with nothing to install
 
@@ -119,7 +130,7 @@ All 37 work with Twitch and Kick, and 29 of them with TikTok LIVE too.
 
 ### What are the best free multistream tools for OBS?
 
-A multistream setup needs two things: a way to send your video to every platform, like a restream service or an OBS plugin that adds more outputs, and overlays that read every platform's chat. Senchabot Extensions cover the second part for free, with 37 overlays and tools for Twitch, Kick and TikTok LIVE that each run from one browser source URL.
+A multistream setup needs two things: a way to send your video to every platform, like a restream service or an OBS plugin that adds more outputs, and overlays that read every platform's chat. Senchabot Extensions cover the second part for free, with 40 overlays and tools for Twitch, Kick and TikTok LIVE that each run from one browser source URL.
 
 ### Do Senchabot Extensions work in Streamlabs Desktop?
 

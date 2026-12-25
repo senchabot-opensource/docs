@@ -7,7 +7,7 @@ extensionsSchema: true
 
 # Ücretsiz Multistream Araçları: OBS, Streamlabs ve Daha Fazlası
 
-**[Senchabot Extensions](https://extensions.senchabot.com/tr)**, **Twitch, Kick ve TikTok LIVE** için 37 ücretsiz multistream overlay'i ve aracıdır. Her biri tek bir tarayıcı kaynağı URL'sidir ve bütün sohbetlerini aynı anda dinler. Böylece tek bir sohbet kutusu, tek bir uyarı kutusu ya da tek bir anket yayın yaptığın her platformu kapsar. **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** ve tarayıcı kaynağı olan her yayın programında çalışır. İndirecek bir şey yok, filigran yok ve çoğu giriş istemez.
+**[Senchabot Extensions](https://extensions.senchabot.com/tr)**, **Twitch, Kick ve TikTok LIVE** için 40 ücretsiz multistream overlay'i ve aracıdır. Her biri tek bir tarayıcı kaynağı URL'sidir ve bütün sohbetlerini aynı anda dinler. Böylece tek bir sohbet kutusu, tek bir uyarı kutusu ya da tek bir anket yayın yaptığın her platformu kapsar. **OBS Studio, Streamlabs Desktop, XSplit, vMix, Lightstream, PRISM Live Studio** ve tarayıcı kaynağı olan her yayın programında çalışır. İndirecek bir şey yok, filigran yok ve çoğu giriş istemez.
 
 ## Çoklu yayın kurulumunda neler gerekir
 
@@ -45,7 +45,7 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 
 ## Araçlar
 
-37'sinin hepsi Twitch ve Kick ile çalışır, 29'u TikTok LIVE ile de.
+40'ının hepsi Twitch ve Kick ile çalışır, 32'si TikTok LIVE ile de.
 
 ### Sohbet
 
@@ -77,6 +77,7 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 | [Abone Hedefi](https://extensions.senchabot.com/tr/setup/sub-goal) | Abonelik ve hediye aboneliklerle dolan bir hedef barı | Evet |
 | [Takipçi Hedefi](https://extensions.senchabot.com/tr/setup/follower-goal) | Yeni takiplerle dolan bir hedef barı; Senchabot Dashboard'dan açılır | Evet |
 | [Bits & Kicks Hedefi](https://extensions.senchabot.com/tr/setup/bits-goal) | Bits, Kicks ve TikTok hediyeleriyle dolan bir hedef barı | Evet |
+| [Destek Hedefi](https://extensions.senchabot.com/tr/setup/support-goal) | Aboneliklerin, Bits'in ve Kicks'in birlikte doldurduğu tek bir hedef barı | Evet |
 | [Hedef Listesi](https://extensions.senchabot.com/tr/setup/goal-list) | Modlarının sohbetten işaretlediği birkaç hedef | Evet |
 | [Subathon Timer](https://extensions.senchabot.com/tr/setup/subathon-timer) | Destek geldikçe uzayan bir geri sayım | Evet |
 | [Sayaç](https://extensions.senchabot.com/tr/setup/counter) | Galibiyetler, mağlubiyetler ya da istediğin her sayı; sohbetten değişir | Evet |
@@ -105,9 +106,19 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 | [Şimdi Çalıyor](https://extensions.senchabot.com/tr/setup/now-playing) | Dinlediğin şarkı, Last.fm üzerinden | Hayır |
 | [Yayın Çerçeveleri](https://extensions.senchabot.com/tr/setup/stream-frames) | Kameran, sohbetin ve ekranın için hazır çerçeveler | Hayır |
 | [Alt Bant](https://extensions.senchabot.com/tr/setup/lower-thirds) | Adını ve konuyu gösteren animasyonlu bir bant | Evet |
+| [Kar Yağışı](https://extensions.senchabot.com/tr/setup/snowfall) | Yağan, biriken ve eriyen kar, yanında bir yılbaşı ağacıyla | Evet |
+| [Evcil Hayvanlar](https://extensions.senchabot.com/tr/setup/pets) | Kamp ateşinin başında, izleyicilerin Bits ve Kicks ile beslediği kediler | Evet |
 | [IRL HUD Overlay](https://extensions.senchabot.com/tr/setup/irl-hud) | IRL yayınlar için görevli ve mini haritalı, oyun tarzı bir HUD | Evet |
 | [Hava Durumu](https://extensions.senchabot.com/tr/setup/weather) | Seçtiğin her yerin canlı hava durumu | Evet |
 | [OBS Bridge](https://extensions.senchabot.com/tr/setup/obs-bridge) | OBS sahnelerini ve kaynaklarını sohbetten değiştir | Evet |
+
+## Bütün yayını tek yerden yönet
+
+Overlay'ler çoklu yayın kurulumunun bir yarısı. Gerisini de Senchabot tek bir ücretsiz hesapla karşılar:
+
+- **[Yayın Yöneticisi](/tr/stream-manager).** Twitch, Kick, YouTube ve TikTok LIVE chat'i tek pencerede. Tek bir mesajı Twitch, Kick ve YouTube'a birlikte gönder, üçünde de moderasyon yap, Twitch ve Kick başlığını birlikte değiştir; TikTok LIVE chat'ini, izleyicilerini, takiplerini ve hediyelerini de takip et.
+- **[Dinamik Overlay](/tr/dynamic-overlay).** Her tuval için tek bir OBS tarayıcı kaynağı; sen ve modların canlı doldurursunuz: YouTube videoları, Kick klipleri, görseller, yazılar ve bu widget'lar. Twitch, Kick ve YouTube için yatay, TikTok LIVE ve YouTube Shorts için dikey tuval var; yatay ve dikey yayın aynı anda yürür.
+- **[Coin ekonomisi](/tr/coin-economy).** Twitch ve Kick chat'lerin için sadakat puanları: izleyiciler chat'e yazdıkça coin kazanır, mağazanda ya da görevlerde harcar.
 
 ## Ücretsiz, kurulacak bir şey yok
 
@@ -119,7 +130,7 @@ Yalnızca OBS Bridge, OBS Studio'nun kendisini ister: sahneleri ve kaynakları O
 
 ### OBS için en iyi ücretsiz multistream araçları hangileri?
 
-Çoklu yayın kurulumunda iki şey gerekir: görüntünü her platforma gönderen bir yol, örneğin bir yeniden yayın hizmeti ya da OBS'e ek çıkış ekleyen bir eklenti, bir de her platformun sohbetini okuyan overlay'ler. Senchabot Extensions ikinci kısmı ücretsiz karşılar: Twitch, Kick ve TikTok LIVE için her biri tek bir tarayıcı kaynağı URL'siyle çalışan 37 overlay ve araç.
+Çoklu yayın kurulumunda iki şey gerekir: görüntünü her platforma gönderen bir yol, örneğin bir yeniden yayın hizmeti ya da OBS'e ek çıkış ekleyen bir eklenti, bir de her platformun sohbetini okuyan overlay'ler. Senchabot Extensions ikinci kısmı ücretsiz karşılar: Twitch, Kick ve TikTok LIVE için her biri tek bir tarayıcı kaynağı URL'siyle çalışan 40 overlay ve araç.
 
 ### Senchabot Extensions Streamlabs Desktop'ta çalışır mı?
 
