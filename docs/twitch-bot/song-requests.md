@@ -1,6 +1,6 @@
 ---
-title: Twitch Bot — Song Requests
-description: Manage song requests from your Twitch chat with manual or Spotify auto-playback modes.
+title: Song requests in Twitch chat with !songreq
+description: Viewers ask for songs in Twitch chat with !songreq, and the requests wait in a list on your dashboard. Mark them as done, skip them or set who can ask.
 ---
 
 # Song Requests <Badge type="warning" text="NEW"/>

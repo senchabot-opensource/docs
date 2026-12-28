@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Twitch Botu — Custom API Sistemi
-description: Senchabot Custom API sistemi ile Twitch özel komutlarınıza harici veri çekin.
+title: Twitch komutunda bir API'den veri gösterin
+description: Özel komutunuza {customapi.https://...} ekleyin; Senchabot o adresten gelen metni Twitch sohbetine yazar. Örneğin o an çaldığınız şarkıyı gösterin.
 ---
 
 # Twitch Botu — Custom API Sistemi <Badge type="warning" text="NEW"/>

@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Twitch Bot — Custom API System
-description: Fetch external data into your Twitch custom commands using the Senchabot Custom API system.
+title: Show data from an API in a Twitch command
+description: Put {customapi.https://...} in a custom command and Senchabot answers in Twitch chat with the text from that address, like the song you're playing right now.
 ---
 
 # Twitch Bot — Custom API System <Badge type="warning" text="NEW"/>

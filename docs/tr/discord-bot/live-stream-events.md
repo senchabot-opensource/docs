@@ -1,6 +1,6 @@
 ---
-title: Discord Botu — Canlı Yayın Etkinlikleri
-description: Discord sunucunuzda Senchabot ile canlı yayın etkinlik kanallarını yapılandırın.
+title: Yayın başlayınca Discord etkinliği oluşturun
+description: "/set-twitch event-channel ile bir duyuru kanalı seçin. O kanaldaki her yayın duyurusu bir Discord etkinliğine de dönüşür ve yayın bitince kaldırılır."
 ---
 
 # Discord Botu — Canlı Yayın Etkinlikleri <Badge type="warning" text="NEW"/>

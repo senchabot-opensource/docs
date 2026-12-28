@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Komut Değişkenleri
-description: Twitch özel komutlarınızda kullanıcı adı, tarih, rastgele sayı ve kanal adı gibi dinamik değişkenleri kullanın.
+title: Twitch komutlarınız için değişkenler
+description: Özel Twitch komutunuza izleyicinin adını, günün tarihini, rastgele bir sayıyı veya kanalınızın adını ekleyin. Her değişkenin örneği var.
 ---
 
 # Twitch Botu — Komut Değişkenleri

@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Kick Bot — Custom Commands
-description: Create, update, delete, and alias custom commands for your Kick channel with Senchabot.
+title: Create custom commands in Kick chat
+description: Make your own Kick commands in chat with !acmd, change them with !ucmd and add other names with !acmda. On the dashboard, choose who can use each one.
 ---
 
 # Kick Bot — Custom Commands <Badge type="warning" text="NEW"/>

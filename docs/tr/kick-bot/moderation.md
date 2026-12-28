@@ -1,6 +1,6 @@
 ---
-title: Kick Botu — Moderasyon
-description: "Senchabot Kick botu için otomatik sohbet moderasyonu: BÜYÜK HARF Tespiti, abone muafiyetli Link Engelleyici, Tekrarlayan ihlallerde zaman aşımı ve Yasaklı Kelimeler."
+title: Kick sohbetinde link ve küfür filtresi
+description: "Kick kanalında sohbet filtrelerini aç: büyük harf, link ve yasaklı kelimeler. Uyarıdan zaman aşımına kadar ne olacağını seç, tekrarlayanlar için artır."
 ---
 
 # Kick Botu — Moderasyon <Badge type="warning" text="YENİ"/>

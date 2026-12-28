@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Yayın Yöneticisi
-description: "Senchabot Twitch Yayın Yöneticisi: Çoklu platform canlı sohbet, yayın bilgisi düzenleyici, etkinlik akışı, gelişmiş Sesli Okuma (TTS) ve moderasyon araçları."
+title: Twitch sohbeti, başlık, moderasyon tek sekmede
+description: Twitch sohbetini oku ve yanıtla, başlığını ve kategorini değiştir, moderasyon yap, etkinlikleri izle ve sohbeti sesli dinle. Hepsi tek sekmede, ücretsiz.
 ---
 
 # Twitch Botu — Yayın Yöneticisi <Badge type="warning" text="YENİ"/>

@@ -1,6 +1,6 @@
 ---
-title: Kick Botu — Yayın Yöneticisi
-description: "Senchabot Kick Yayın Yöneticisi: Çoklu platform canlı sohbet, yayın bilgisi düzenleyici, etkinlik akışı, gelişmiş Sesli Okuma (TTS) ve moderasyon araçları."
+title: Kick sohbeti, başlık ve moderasyon tek sekmede
+description: Kick sohbetini oku ve yanıtla, başlığını ve kategorini değiştir, moderasyon yap, etkinlikleri izle ve sohbeti sesli dinle. Hepsi tek sekmede, ücretsiz.
 ---
 
 # Kick Botu — Yayın Yöneticisi <Badge type="warning" text="YENİ"/>

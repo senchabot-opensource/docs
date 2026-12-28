@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Discord Bot — Custom Commands
-description: Create, update, delete, and alias custom slash commands for your Discord server with Senchabot.
+title: Create custom commands in your Discord server
+description: Make your own commands with /acmd, change them with /ucmd and delete them with /dcmd. Add other names with /acmda and see the whole list with /cmds.
 ---
 
 # Discord Bot — Custom Commands <Badge type="warning" text="NEW"/>

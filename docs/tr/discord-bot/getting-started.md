@@ -1,6 +1,6 @@
 ---
-title: Discord Botu — Başlamadan Önce
-description: Senchabot'u Discord sunucunuza davet edin ve slash komutları, Twitch, Kick ve TikTok canlı yayın duyuruları ve moderasyon araçlarıyla topluluğunuzu yönetmeye başlayın.
+title: Senchabot'u Discord sunucunuza ekleyin
+description: "Senchabot'u Discord sunucunuza iki adımda ekleyin: davet bağlantısını açın ve vereceğiniz izinleri seçin. Ücretsizdir, kredi kartı gerekmez."
 ---
 
 # Discord Botu — Başlamadan Önce

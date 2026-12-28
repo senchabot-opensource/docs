@@ -1,7 +1,7 @@
 ---
 outline: [2, 4]
-title: Discord Bot — Live Stream Announcements
-description: Configure Twitch, Kick and TikTok livestream announcements in your Discord server with Senchabot.
+title: Twitch, Kick and TikTok live alerts in Discord
+description: Post an alert in your Discord server when a Twitch, Kick or TikTok streamer goes live. Choose the channel, write your own message and filter by category.
 ---
 
 # Discord Bot — Live Stream Announcements <Badge type="warning" text="NEW"/>

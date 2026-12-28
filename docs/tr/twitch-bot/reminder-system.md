@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Hatırlatıcı Sistemi
-description: Planlanan Twitch hatırlatıcı sistemi.
+title: Twitch hatırlatıcıları (planlanıyor)
+description: "Twitch sohbeti için !reminder hatırlatıcıları planlanıyor, henüz çalışmıyor. Komut zamanlayıcılar şimdiden var: bir komutu belirlediğiniz aralıkla yazar."
 ---
 
 # Twitch Botu — Hatırlatıcı Sistemi <Badge type="danger" text="planned | not active" />

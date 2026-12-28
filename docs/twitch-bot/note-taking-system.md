@@ -1,6 +1,6 @@
 ---
-title: Twitch Bot — Note Taking System
-description: Planned note-taking system for Twitch channels.
+title: Twitch chat notes (planned)
+description: Saving notes from Twitch chat with !note, so you can read them later on your dashboard, is planned. The command doesn't work yet.
 ---
 
 # Twitch Bot — Note Taking System <Badge type="danger" text="planned | not active" />

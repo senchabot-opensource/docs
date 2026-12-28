@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Kick Botu — Özel Komutlar
-description: Kick kanalınız için Senchabot ile özel komut oluşturun, güncelleyin, silin ve takma ad ekleyin.
+title: Kick sohbetinde özel komut oluşturun
+description: "!acmd ile Kick sohbetinden komut oluşturun, !ucmd ile değiştirin, !acmda ile takma ad ekleyin. Her komutu kimlerin kullanabileceğini panelden seçin."
 ---
 
 # Kick Botu — Özel Komutlar <Badge type="warning" text="NEW"/>

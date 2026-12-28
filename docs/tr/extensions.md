@@ -1,6 +1,6 @@
 ---
-title: Extensions
-description: OBS için ücretsiz Senchabot Extensions — sohbet yer paylaşımları, uyarılar, geri sayımlar, hedefler, anketler ve yayın araçları; Twitch, Kick ve TikTok LIVE için, her biri kendi kurulum sayfasıyla.
+title: Twitch, Kick ve TikTok için ücretsiz overlay'ler
+description: "OBS için ücretsiz overlay'ler ve yayın araçları: sohbet kutusu, uyarılar, hedefler, anketler ve geri sayımlar. Twitch, Kick ve TikTok LIVE ile çalışır."
 ---
 
 # Extensions

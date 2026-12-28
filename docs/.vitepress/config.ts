@@ -89,11 +89,7 @@ const structuredData = {
         price: '0',
         priceCurrency: 'USD',
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5',
-        ratingCount: '100',
-      },
+      // No aggregateRating: Google only allows one backed by real reviews shown on the page.
     },
   ],
 }

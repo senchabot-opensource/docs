@@ -1,6 +1,6 @@
 ---
-title: Kick Bot — Triggers
-description: "Triggers for Senchabot Kick bot: chat messages and stream events, match types, permissions and moderation audiences, response actions, variables, and cooldowns."
+title: Automatic replies and actions on Kick
+description: "Let Senchabot act on its own on Kick: reply, run a command, time someone out or change your category when a message matches or your stream starts."
 ---
 
 <script setup>

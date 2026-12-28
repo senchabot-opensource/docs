@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Komutlar
-description: Senchabot Twitch sistem komutlarının tam referansı; takip çağrısı, takip süresi, klip, raid grupları ve zamanlayıcılar dahil.
+title: Twitch sohbet komutları ve ne işe yaradıkları
+description: "Senchabot'un Twitch sohbetinde yanıtladığı komutlar: yayıncı tanıtımı, takip süresi, yayın süresi, klip, zamanlayıcılar, şarkı istekleri ve özel komutlarınız."
 ---
 
 # Twitch Botu — Komutlar

@@ -1,6 +1,6 @@
 ---
-title: Kick Bot — Song Requests
-description: Manage song requests from your Kick chat with manual or Spotify auto-playback modes.
+title: Song requests in Kick chat with !songreq
+description: Viewers ask for songs in Kick chat with !songreq, and the requests wait in a list on your dashboard. Mark them as done, skip them or set who can ask.
 ---
 
 # Song Requests <Badge type="warning" text="NEW"/>

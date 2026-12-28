@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Moderasyon
-description: "Senchabot Twitch botu için otomatik sohbet moderasyonu: BÜYÜK HARF Tespiti, abone muafiyetli Link Engelleyici, Tekrarlayan ihlallerde zaman aşımı ve Yasaklı Kelimeler."
+title: Twitch sohbetinde link ve küfür filtresi
+description: "Twitch kanalında sohbet filtrelerini aç: büyük harf, link ve yasaklı kelimeler. Uyarıdan zaman aşımına kadar ne olacağını seç, tekrarlayanlar için artır."
 ---
 
 # Twitch Botu — Moderasyon <Badge type="warning" text="YENİ"/>
