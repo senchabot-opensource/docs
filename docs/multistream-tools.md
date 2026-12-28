@@ -1,5 +1,5 @@
 ---
-title: Free Multistream Tools for OBS, Streamlabs, and More
+title: Free multistream tools for Twitch and Kick
 description: Free multistream tools for Twitch, Kick and TikTok LIVE. One chat box, alerts, goals, polls and chat games for OBS, Streamlabs and any browser source.
 faqSection: Frequently asked questions
 extensionsSchema: true

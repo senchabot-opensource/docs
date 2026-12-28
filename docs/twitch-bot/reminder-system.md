@@ -1,6 +1,6 @@
 ---
-title: Twitch Bot — Reminder System
-description: Planned reminder system for Twitch channels.
+title: Twitch chat reminders (planned)
+description: "Reminders with !reminder are planned for Twitch chat and don't work yet. Command timers already do: they repeat a command at the interval you set."
 ---
 
 # Twitch Bot — Reminder System <Badge type="danger" text="planned | not active" />

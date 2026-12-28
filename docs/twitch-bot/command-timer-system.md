@@ -1,6 +1,6 @@
 ---
-title: Twitch Bot — Command Timer System
-description: Learn how to create, manage, and delete automated command timers on Twitch with Senchabot.
+title: Repeat a command on a timer in Twitch chat
+description: "Type !atimer with a command and an interval, and Senchabot posts that command in your Twitch chat again and again. Also: how to list and delete timers."
 ---
 
 # Twitch Bot — Command Timer System <Badge type="warning" text="NEW" />

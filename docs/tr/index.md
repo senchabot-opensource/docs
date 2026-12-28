@@ -1,6 +1,6 @@
 ---
-title: Giriş
-description: "Senchabot; Discord, Twitch, Kick, YouTube, TikTok ve Telegram için çok amaçlı bir bot: komutlar, sadakat puanları, duyurular, yayın yöneticisi ve overlay'ler."
+title: Sohbet botu, uyarılar ve overlay'ler için rehber
+description: "Senchabot'u Twitch, Kick, Discord, Telegram, YouTube ve TikTok'ta kullanmayı öğren: komutlar, zamanlayıcılar, yayın uyarıları, coinler ve overlay'ler."
 ---
 
 # Giriş

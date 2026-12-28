@@ -1,6 +1,6 @@
 ---
-title: Kick Bot — Command Variables
-description: Use dynamic variables like user names, dates, random numbers, and channel names in your Kick custom commands.
+title: Variables for your Kick commands
+description: Put a viewer's name, today's date, a random number or your channel's name in a custom Kick command. Each variable comes with an example you can copy.
 ---
 
 # Kick Bot — Command Variables

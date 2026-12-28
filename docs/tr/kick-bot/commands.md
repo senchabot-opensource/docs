@@ -1,6 +1,6 @@
 ---
-title: Kick Botu — Komutlar
-description: Senchabot Kick sistem komutlarının tam referansı; takip çağrısı ve yayın süresi dahil.
+title: Kick sohbet komutları ve ne işe yaradıkları
+description: "Senchabot'un Kick sohbetinde yanıtladığı komutlar: yayıncı tanıtımı, yayın süresi, şarkı istekleri ve özel komutlarınız. Kick'te çalışmayanlar da listede."
 ---
 
 # Kick Botu — Komutlar

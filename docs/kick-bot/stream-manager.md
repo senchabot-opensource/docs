@@ -1,6 +1,6 @@
 ---
-title: Kick Bot — Stream Manager
-description: "Senchabot Stream Manager for Kick: Unified multiplatform live chat, stream metadata editor, activity feed, advanced Text-To-Speech (TTS), and moderation controls."
+title: Kick chat, title and moderation in one tab
+description: Read and answer Kick chat, change your title and category, moderate, follow your activity feed and have chat read aloud, all in one browser tab. Free.
 ---
 
 # Kick Bot — Stream Manager <Badge type="warning" text="NEW"/>

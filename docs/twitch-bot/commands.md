@@ -1,6 +1,6 @@
 ---
-title: Twitch Bot — Commands
-description: Complete reference for Senchabot Twitch system commands including shoutouts, followage, clips, raid groups, and timers.
+title: Twitch chat commands and what they do
+description: "The commands Senchabot answers in Twitch chat: shoutouts, followage, uptime, clips, timers, song requests and your own commands, each with what it does."
 ---
 
 # Twitch Bot — Commands

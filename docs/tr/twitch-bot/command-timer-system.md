@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Komut Zamanlayıcı Sistemi
-description: Twitch'te Senchabot ile otomatik komut zamanlayıcıları oluşturmayı, yönetmeyi ve silmeyi öğrenin.
+title: Twitch sohbeti için komut zamanlayıcı kurun
+description: "!atimer yazıp bir komut ve aralık verin; Senchabot o komutu Twitch sohbetinize tekrar tekrar yazar. Zamanlayıcıları listeleme ve silme de bu sayfada."
 ---
 
 # Twitch Botu — Komut Zamanlayıcı Sistemi <Badge type="warning" text="NEW" />

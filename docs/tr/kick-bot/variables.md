@@ -1,6 +1,6 @@
 ---
-title: Kick Botu — Komut Değişkenleri
-description: Kick özel komutlarınızda kullanıcı adı, tarih, rastgele sayı ve kanal adı gibi dinamik değişkenleri kullanın.
+title: Kick komutlarınız için değişkenler
+description: Özel Kick komutunuza izleyicinin adını, günün tarihini, rastgele bir sayıyı veya kanalınızın adını ekleyin. Her değişkenin örneği var.
 ---
 
 # Kick Botu — Komut Değişkenleri

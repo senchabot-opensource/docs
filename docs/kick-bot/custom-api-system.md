@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Kick Bot — Custom API System
-description: Fetch external data into your Kick custom commands using the Senchabot Custom API system.
+title: Show data from an API in a Kick command
+description: Put {customapi.https://...} in a custom command and Senchabot answers in Kick chat with the text from that address, such as the song you're playing right now.
 ---
 
 # Kick Bot — Custom API System <Badge type="warning" text="NEW"/>

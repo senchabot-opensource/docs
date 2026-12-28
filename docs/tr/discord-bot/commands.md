@@ -1,6 +1,6 @@
 ---
-title: Discord Botu — Komutlar
-description: Senchabot Discord slash komutlarının tam referansı; Twitch, Kick ve TikTok yayın duyuruları, YouTube video duyuruları, purge ve sunucu ayarları dahil.
+title: Discord slash komutları ve ne işe yaradıkları
+description: "Senchabot'un Discord sunucunuza eklediği slash komutları: Twitch, Kick ve TikTok yayın duyuruları, YouTube video duyuruları, özel komutlar ve /purge."
 ---
 
 <script setup>

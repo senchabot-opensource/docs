@@ -1,6 +1,6 @@
 ---
-title: Introduction
-description: "Senchabot is a multi-purpose bot for Discord, Twitch, Kick, YouTube, TikTok and Telegram: commands, loyalty points, live alerts, a stream manager and overlays."
+title: Guides for the chat bot, alerts and overlays
+description: "How to use Senchabot on Twitch, Kick, Discord, Telegram, YouTube and TikTok: chat commands, timers, live alerts, coins, the Stream Manager and overlays."
 ---
 
 # Introduction

@@ -1,17 +1,13 @@
 ---
-title: Kick Bot — Getting Started
-description: Invite Senchabot to your Kick channel and start managing your community with custom commands, timers, and moderation tools.
+title: Add a chat bot to your Kick channel
+description: "Add Senchabot to your Kick channel: sign in with Kick, make it a moderator with /mod Senchabot and check that it answers in chat. Free, no credit card."
 ---
 
 # Kick Bot — Getting Started
 
 ## Invite to Your Kick Channel
 
-Invite the bot to your channel by writing the command in [Senchabot](https://kick.com/senchabot/)'s chat.
-
-```
-!invite
-```
+Open the [invite link](https://senchabot.com/dashboard?botJoin=true) and sign in with your Kick account. Senchabot joins your channel on its own, with no command to type.
 
 Then, give `moderator` role to Senchabot with the command below in your channel chat.
 

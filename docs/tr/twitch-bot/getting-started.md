@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Başlamadan Önce
-description: Senchabot'u Twitch kanalınıza davet edin ve özel komutlar, zamanlayıcılar ve moderasyon araçlarıyla topluluğunuzu yönetmeye başlayın.
+title: Twitch kanalınıza sohbet botu ekleyin
+description: Senchabot'u Twitch kanalınıza ekleyin, /mod Senchabot ile moderatör yapın ve sohbette yanıt verdiğini görün. Ücretsizdir, kredi kartı gerekmez.
 ---
 
 # Twitch Botu — Başlamadan Önce

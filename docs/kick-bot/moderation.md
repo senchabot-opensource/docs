@@ -1,6 +1,6 @@
 ---
-title: Kick Bot — Moderation
-description: "Automated chat moderation for Senchabot Kick bot: ALL CAPS detection, Link Blocker with subscriber exemptions, Timeout Repeat Offenders, and Blocked Words."
+title: Filter links, caps and bad words in Kick chat
+description: "Turn on chat filters for your Kick channel: all caps, links and blocked words. Choose what happens, from a warning to a timeout, also for repeat offenders."
 ---
 
 # Kick Bot — Moderation <Badge type="warning" text="NEW"/>

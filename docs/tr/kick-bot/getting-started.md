@@ -1,17 +1,13 @@
 ---
-title: Kick Botu — Başlamadan Önce
-description: Senchabot'u Kick kanalınıza davet edin ve özel komutlar, zamanlayıcılar ve moderasyon araçlarıyla topluluğunuzu yönetmeye başlayın.
+title: Kick kanalınıza sohbet botu ekleyin
+description: "Senchabot'u Kick kanalınıza ekleyin: Kick ile giriş yapın, /mod Senchabot ile moderatör yapın ve sohbette yanıt verdiğini görün. Kredi kartı gerekmez."
 ---
 
 # Kick Botu — Başlamadan Önce
 
 ## Kick Kanalınıza Davet Edin
 
-Komutu [Senchabot](https://kick.com/senchabot/)'un sohbetine yazarak botu kanalınıza davet ediniz.
-
-```
-!invite
-```
+[Davet bağlantısını](https://senchabot.com/dashboard?botJoin=true) açıp Kick hesabınızla giriş yapınız. Senchabot kanalınıza kendiliğinden katılır, komut yazmanıza gerek yoktur.
 
 Ardından kanal sohbetinde aşağıdaki komutla Senchabot'a `moderatör` rolü veriniz.
 

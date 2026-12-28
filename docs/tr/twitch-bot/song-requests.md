@@ -1,6 +1,6 @@
 ---
-title: Twitch Botu — Şarkı İstekleri
-description: Twitch sohbetinden gelen şarkı isteklerini manuel veya Spotify otomatik oynatma modlarıyla yönetin.
+title: Twitch sohbetinde !songreq ile şarkı isteği
+description: İzleyicileriniz Twitch sohbetinde !songreq ile şarkı ister, istekler panelinizdeki listede bekler. Tamamlandı olarak işaretleyin, atlayın veya silin.
 ---
 
 # Şarkı İstekleri <Badge type="warning" text="NEW"/>

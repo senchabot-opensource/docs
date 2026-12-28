@@ -1,6 +1,6 @@
 ---
-title: Kick Bot — Commands
-description: Complete reference for Senchabot Kick system commands including shoutouts and uptime.
+title: Kick chat commands and what they do
+description: "The commands Senchabot answers in Kick chat: shoutouts, uptime, song requests and your own commands. Also listed: the ones that don't work on Kick."
 ---
 
 # Kick Bot — Commands

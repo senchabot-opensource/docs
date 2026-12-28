@@ -1,5 +1,5 @@
 ---
-title: "Ücretsiz Multistream Araçları: OBS, Streamlabs ve Daha Fazlası"
+title: "Ücretsiz multistream araçları: Twitch ve Kick"
 description: Twitch, Kick ve TikTok LIVE için ücretsiz multistream araçları. Tek sohbet kutusu, uyarılar, hedefler ve anketler; OBS, Streamlabs ve her tarayıcı kaynağında.
 faqSection: Sıkça sorulan sorular
 extensionsSchema: true

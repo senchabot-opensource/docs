@@ -1,6 +1,6 @@
 ---
-title: Twitch Bot — Getting Started
-description: Invite Senchabot to your Twitch channel and start managing your community with custom commands, timers, and moderation tools.
+title: Add a chat bot to your Twitch channel
+description: Add Senchabot to your Twitch channel, make it a moderator with /mod Senchabot and check that it answers in chat. Free, with no credit card needed.
 ---
 
 # Twitch Bot — Getting Started

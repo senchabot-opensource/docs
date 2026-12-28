@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Discord Botu — Custom API Sistemi
-description: Senchabot Custom API sistemi ile Discord özel komutlarınıza harici veri çekin.
+title: Discord komutunda bir API'den veri gösterin
+description: Özel komutunuza {customapi.https://...} ekleyin; Senchabot o adresten gelen metni Discord'da yanıt olarak yazar. Örneğin o an çaldığınız şarkıyı gösterin.
 ---
 
 # Discord Botu — Custom API Sistemi <Badge type="warning" text="NEW"/>

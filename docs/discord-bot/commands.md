@@ -1,6 +1,6 @@
 ---
-title: Discord Bot — Commands
-description: Complete reference for Senchabot Discord slash commands including Twitch, Kick and TikTok live stream announcements, YouTube video announcements, purge, and server settings.
+title: Discord slash commands and what they do
+description: "The slash commands Senchabot adds to your Discord server: live alerts for Twitch, Kick and TikTok, YouTube video alerts, custom commands, /purge and more."
 ---
 
 <script setup>

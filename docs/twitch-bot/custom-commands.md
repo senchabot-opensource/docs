@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Twitch Bot — Custom Commands
-description: Create, update, delete, and alias custom commands for your Twitch channel with Senchabot.
+title: Create custom commands in Twitch chat
+description: Make your own Twitch commands in chat with !acmd, change them with !ucmd and add other names with !acmda. On the dashboard, choose who can use each one.
 ---
 
 # Twitch Bot — Custom Commands <Badge type="warning" text="NEW"/>

@@ -1,6 +1,6 @@
 ---
-title: Twitch Bot — Moderation
-description: "Automated chat moderation for Senchabot Twitch bot: ALL CAPS detection, Link Blocker with subscriber exemptions, Timeout Repeat Offenders, and Blocked Words."
+title: Filter links, caps and bad words in Twitch chat
+description: "Turn on chat filters for your Twitch channel: all caps, links and blocked words. Choose what happens, from a warning to a timeout, also for repeat offenders."
 ---
 
 # Twitch Bot — Moderation <Badge type="warning" text="NEW"/>

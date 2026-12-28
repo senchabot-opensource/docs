@@ -1,6 +1,6 @@
 ---
-title: Discord Bot — Live Stream Events
-description: Configure livestream event channels in your Discord server with Senchabot.
+title: Create a Discord event when a stream goes live
+description: Choose an alert channel with /set-twitch event-channel. Each live alert posted there also becomes a Discord event, which goes away when the stream ends.
 ---
 
 # Discord Bot — Live Stream Events <Badge type="warning" text="NEW"/>

@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Twitch Botu — Özel Komutlar
-description: Twitch kanalınız için Senchabot ile özel komut oluşturun, güncelleyin, silin ve takma ad ekleyin.
+title: Twitch sohbetinde özel komut oluşturun
+description: "!acmd ile Twitch sohbetinden komut oluşturun, !ucmd ile değiştirin, !acmda ile takma ad ekleyin. Her komutu kimlerin kullanabileceğini panelden seçin."
 ---
 
 # Twitch Botu — Özel Komutlar <Badge type="warning" text="NEW"/>

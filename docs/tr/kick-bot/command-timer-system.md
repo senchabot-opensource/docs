@@ -1,33 +1,23 @@
 ---
-title: Kick Botu — Komut Zamanlayıcı Sistemi
-description: Planlanan Kick komut zamanlayıcı sistemi.
+title: Kick sohbeti için komut zamanlayıcı kurun
+description: Senchabot, Discord bağlantınız gibi bir komutu Kick sohbetinize belirlediğiniz aralıkla yazsın. Zamanlayıcıyı panelden kurarsınız, ikisi ücretsizdir.
 ---
 
 # Kick Botu — Komut Zamanlayıcı Sistemi <Badge type="warning" text="NEW" />
 
+Komut zamanlayıcı, seçtiğiniz bir [özel komutu](/tr/kick-bot/custom-commands) belirlediğiniz aralıkla sohbete tekrar tekrar yazar. Kick'te zamanlayıcılar sohbet komutlarıyla değil, panelden kurulur.
+
 ## Komut Zamanlayıcı Ekleme
 
-```
-!atimer [komut_adı] [aralık (sayı, dakika)]
-```
+1. [Panelde](https://senchabot.com/dashboard) Kick kanalınızı açıp **Zamanlayıcılar** sayfasına gidiniz.
+2. **Oluştur** düğmesine tıklayınız.
+3. **Komut Adı** alanına komutu yazınız, örneğin `su-ic`.
+4. **Aralık** alanına ne sıklıkla çalışacağını yazınız, örneğin `30m` veya `1h`.
+5. **Etkin** seçeneğini açık bırakıp **Gönder** düğmesine tıklayınız.
 
-Belirlediğiniz [özel komutu](/tr/kick-bot/custom-commands) verdiğiniz aralıkla otomatik olarak döndürür.
+Bu komut henüz yoksa **Komut İçeriği** alanı açılır. Komutun metnini oraya yazıp **Komut ve Zamanlayıcı Oluştur** düğmesine tıklayınız.
 
-::: details Örnek Kullanım
-
-Komut Zamanlayıcı Ekleme
-
-```
-!atimer su-ic 30
-```
-
-Senchabot'un Yanıtı
-
-```
-Command Timer Enabled: su-ic.
-```
-
-Örnek Sonuç
+::: details Örnek Sonuç
 
 ```
 Senchabot (08:00 AM): Su içmeyi unutma!
@@ -39,42 +29,15 @@ Senchabot (09:30 AM): Su içmeyi unutma!
 
 ::: info Bilgilendirme
 
-`!timers` komutu ile zamanlayıcı listesini görebilirsiniz.
-
-En fazla 3 komut zamanlayıcısı oluşturabilirsiniz.
+- Ücretsiz olarak en fazla **2 komut zamanlayıcısı** oluşturabilirsiniz. Başka yayıncıları Senchabot'a davet ettikçe bu sınır yükselir.
+- Aralık **1 dakika** ile **24 saat** arasında olabilir.
+- Zamanlayıcı yalnızca son çalışmasından bu yana sohbete en az **10 mesaj** yazıldıysa çalışır, böylece boş sohbete yazmaz.
 :::
 
 ## Komut Zamanlayıcı Silme
 
-```
-!dtimer [komut_adı]
-```
-
-::: details Örnek Kullanım
-
-Komut Zamanlayıcı Silme
-
-```
-!dtimer su-ic
-```
-
-Senchabot'un Yanıtı
-
-```
-Command Timer Deleted: su-ic.
-```
-
-:::
+**Zamanlayıcılar** sayfasında zamanlayıcının yanındaki **Sil** düğmesine tıklayınız. Zamanlayıcıyı silmeden durdurmak için **Durum** anahtarını kapatınız.
 
 ## Zamanlayıcı Komutlarına Erişim
 
-```
-!timers
-```
-
-::: details Örnek Yanıt
-
-```
-Command Timers: su-ic, socials, discord.
-```
-:::
+**Zamanlayıcılar** sayfası tüm zamanlayıcılarınızı durumu, adı, aralığı ve platformlarıyla listeler.

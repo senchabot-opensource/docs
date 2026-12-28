@@ -1,6 +1,6 @@
 ---
-title: Kick Botu — Tetikleyiciler
-description: "Senchabot Kick botu için tetikleyiciler: sohbet mesajları ve yayın olayları, eşleşme tipleri, izinler ve denetim hedef kitleleri, yanıt eylemleri, değişkenler ve bekleme süreleri."
+title: Kick için otomatik yanıtlar ve eylemler
+description: "Senchabot Kick'te kendiliğinden yanıt versin, komut çalıştırsın veya zaman aşımı uygulasın: bir mesaj kuralınıza uyunca ya da yayın başlayınca."
 ---
 
 <script setup>

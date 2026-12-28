@@ -1,7 +1,7 @@
 ---
 outline: [2, 4]
-title: Discord Botu — Canlı Yayın Duyuruları
-description: Discord sunucunuzda Senchabot ile Twitch, Kick ve TikTok canlı yayın duyurularını yapılandırın.
+title: Discord'da Twitch, Kick ve TikTok yayın duyurusu
+description: Bir Twitch, Kick veya TikTok yayıncısı yayına girince Discord sunucunuzda duyurun. Kanalı seçin, kendi mesajınızı yazın ve kategoriye göre filtreleyin.
 ---
 
 # Discord Botu — Canlı Yayın Duyuruları <Badge type="warning" text="NEW"/>

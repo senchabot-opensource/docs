@@ -1,6 +1,6 @@
 ---
-title: Extensions
-description: Free Senchabot Extensions for OBS — chat overlays, alerts, countdowns, goals, polls and stream tools for Twitch, Kick and TikTok LIVE, each with its own setup page.
+title: Free OBS overlays for Twitch, Kick and TikTok
+description: "Free overlays and stream tools for OBS: chat box, alerts, goals, polls and countdowns for Twitch, Kick and TikTok LIVE. Each one has its own setup page."
 ---
 
 # Extensions

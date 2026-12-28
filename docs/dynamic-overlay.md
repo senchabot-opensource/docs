@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Overlay: One OBS Source You Change Live"
-description: "Senchabot's Dynamic Overlay is a canvas you fill live from the Dashboard: YouTube videos, Kick clips, images, texts and widgets in one OBS browser source."
+description: "Senchabot's Dynamic Overlay is a canvas you fill live from the dashboard: YouTube videos, Kick clips, images, texts and widgets in one OBS browser source."
 faqSection: Frequently asked questions
 ---
 

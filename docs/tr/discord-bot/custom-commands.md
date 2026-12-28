@@ -1,7 +1,7 @@
 ---
 outline: [2, 3]
-title: Discord Botu — Özel Komutlar
-description: Discord sunucunuz için Senchabot ile özel slash komutları oluşturun, güncelleyin, silin ve takma ad ekleyin.
+title: Discord sunucunuzda özel komut oluşturun
+description: "/acmd ile kendi komutunuzu oluşturun, /ucmd ile değiştirin, /dcmd ile silin. /acmda ile takma ad ekleyin, tüm komutları /cmds ile görün."
 ---
 
 # Discord Botu — Özel Komutlar <Badge type="warning" text="NEW"/>
